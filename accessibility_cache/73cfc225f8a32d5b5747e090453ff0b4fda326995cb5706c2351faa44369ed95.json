@@ -1,0 +1,40 @@
+{
+  "tag_type": "P",
+  "content": "2",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "2"
+  },
+  "bbox": [
+    54.0,
+    753.23095703125,
+    61.6619987487793,
+    763.2659912109375
+  ],
+  "spans": [
+    {
+      "text": "2 ",
+      "bbox": [
+        54.0,
+        753.23095703125,
+        61.6619987487793,
+        763.2659912109375
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 2,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "2 ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": null
+  }
+}

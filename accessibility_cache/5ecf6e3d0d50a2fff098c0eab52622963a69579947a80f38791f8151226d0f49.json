@@ -1,0 +1,70 @@
+{
+  "tag_type": "P",
+  "content": "10 Pentazocine Hydrochloride and Naloxone Hydrochloride BPXPN-00051",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "10 Pentazocine Hydrochloride and Naloxone Hydrochloride BPXPN-00051"
+  },
+  "bbox": [
+    94.46399688720703,
+    172.71498107910156,
+    392.4520263671875,
+    189.7999725341797
+  ],
+  "spans": [
+    {
+      "text": "10 ",
+      "bbox": [
+        94.46399688720703,
+        176.1950225830078,
+        107.4020004272461,
+        186.2300262451172
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Pentazocine Hydrochloride and Naloxone Hydrochloride ",
+      "bbox": [
+        155.89999389648438,
+        172.71498107910156,
+        392.4520263671875,
+        182.74998474121094
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 56,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00051 ",
+      "bbox": [
+        155.89999389648438,
+        183.1099853515625,
+        198.8780059814453,
+        189.7999725341797
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 56,
+      "end": 68,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "10 Pentazocine Hydrochloride and Naloxone Hydrochloride BPXPN-00051 ",
+    "average_font_size": 8.0,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

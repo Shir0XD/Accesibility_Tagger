@@ -1,0 +1,2606 @@
+{
+  "document": {
+    "version": "1.0",
+    "created": "2025-11-10T11:47:39.626919",
+    "structure_tree": {
+      "type": "Document",
+      "content": "",
+      "page": null,
+      "bbox": null,
+      "spans": [],
+      "metadata": {
+        "node_type": "document",
+        "role": "Document"
+      },
+      "children": [
+        {
+          "type": "Sect",
+          "content": "Page 1",
+          "page": 1,
+          "bbox": null,
+          "spans": [],
+          "metadata": {
+            "node_type": "page",
+            "role": "Sect",
+            "page_number": 1
+          },
+          "children": [
+            {
+              "type": "Figure",
+              "content": "",
+              "page": 1,
+              "bbox": [
+                42.52000045776367,
+                25.51202392578125,
+                192.52000427246094,
+                48.01202392578125
+              ],
+              "spans": [],
+              "metadata": {
+                "node_type": "figure",
+                "xref": 8
+              },
+              "attributes": {
+                "alt": "Figure",
+                "lang": "en",
+                "actualText": "Figure"
+              },
+              "children": []
+            },
+            {
+              "type": "H1",
+              "content": "Invoice",
+              "page": 1,
+              "bbox": [
+                479.9809875488281,
+                54.58660125732422,
+                552.760498046875,
+                75.70659637451172
+              ],
+              "spans": [
+                {
+                  "text": "Invoice",
+                  "bbox": [
+                    479.9809875488281,
+                    54.58660125732422,
+                    552.760498046875,
+                    75.70659637451172
+                  ],
+                  "font": "Helvetica-Bold",
+                  "size": 21.1200008392334,
+                  "color": 3355443,
+                  "start": 0,
+                  "end": 7,
+                  "matrix": null
+                }
+              ],
+              "metadata": {
+                "node_type": "heading1",
+                "original_text": "Invoice",
+                "average_font_size": 21.1200008392334,
+                "max_font_size": 21.1200008392334,
+                "min_font_size": 21.1200008392334,
+                "level": 1
+              },
+              "attributes": {
+                "lang": "en",
+                "actualText": "Invoice",
+                "title": "Invoice",
+                "summary": "Main heading for the document, indicating it is an invoice."
+              },
+              "children": [
+                {
+                  "type": "P",
+                  "content": "Invoice Number INV-3337",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Invoice Number INV-3337"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "From:",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "From:"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "DEMO - Sliced Invoices Order Number 12345",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "DEMO - Sliced Invoices Order Number 12345"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Suite 5A-1204 Invoice Date January 25, 2016",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Suite 5A-1204 Invoice Date January 25, 2016"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "123 Somewhere Street",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "123 Somewhere Street"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Due Date January 31, 2016",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Due Date January 31, 2016"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Your City AZ 12345",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Your City AZ 12345"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Total Due $93.50",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Total Due $93.50"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "admin@slicedinvoices.com",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "admin@slicedinvoices.com"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "To:",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "To:"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Test Business",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Test Business"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "123 Somewhere St",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "123 Somewhere St"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Melbourne, VIC 3000",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Melbourne, VIC 3000"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "test@test.com",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "test@test.com"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "a",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "a"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "P",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "P"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Sub Total $85.00",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Sub Total $85.00"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Tax $8.50",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Tax $8.50"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Total $93.50",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Total $93.50"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "ANZ Bank",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "ANZ Bank"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "ACC # 1234 1234",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "ACC # 1234 1234"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "BSB # 4321 432",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "paragraph"
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "BSB # 4321 432"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "Table",
+                  "content": "",
+                  "page": 1,
+                  "bbox": [
+                    42.80125,
+                    99.21299999999997,
+                    552.4119285714286,
+                    524.344
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "table",
+                    "table_rows": [
+                      [
+                        {
+                          "text": "Hrs/Qty",
+                          "row": 1,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "Service",
+                          "row": 1,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "d\nRate/Price",
+                          "row": 1,
+                          "col": 2,
+                          "bbox": null
+                        },
+                        {
+                          "text": "Adjust",
+                          "row": 1,
+                          "col": 3,
+                          "bbox": null
+                        },
+                        {
+                          "text": "Sub Total",
+                          "row": 1,
+                          "col": 4,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "1.00",
+                          "row": 2,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "Web Design\nThis is a sample description...",
+                          "row": 2,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "i\n$85.00",
+                          "row": 2,
+                          "col": 2,
+                          "bbox": null
+                        },
+                        {
+                          "text": "0.00%",
+                          "row": 2,
+                          "col": 3,
+                          "bbox": null
+                        },
+                        {
+                          "text": "$85.00",
+                          "row": 2,
+                          "col": 4,
+                          "bbox": null
+                        }
+                      ]
+                    ],
+                    "has_header": true,
+                    "table_index": 0
+                  },
+                  "children": [
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        42.80125,
+                        99.21299999999997,
+                        552.4119285714286,
+                        524.344
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 0
+                      },
+                      "children": [
+                        {
+                          "type": "TH",
+                          "content": "Hrs/Qty",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Hrs/Qty"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TH",
+                          "content": "Service",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Service"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TH",
+                          "content": "d\nRate/Price",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "d\nRate/Price"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "d",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 0,
+                                "col_index": 2
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "d"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Rate/Price",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 0,
+                                "col_index": 2
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Rate/Price"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TH",
+                          "content": "Adjust",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 3
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Adjust"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TH",
+                          "content": "Sub Total",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 4
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Sub Total"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        42.80125,
+                        99.21299999999997,
+                        552.4119285714286,
+                        524.344
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 1
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "1.00",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "1.00"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "Web Design\nThis is a sample description...",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Web Design\nThis is a sample description..."
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "Web Design",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 1,
+                                "col_index": 1
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Web Design"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "This is a sample description...",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 1,
+                                "col_index": 1
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "This is a sample description..."
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "i\n$85.00",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "i\n$85.00"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "i",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 1,
+                                "col_index": 2
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "i"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "$85.00",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 1,
+                                "col_index": 2
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "$85.00"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "0.00%",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 3
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "0.00%"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "$85.00",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 4
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "$85.00"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Table",
+                  "content": "",
+                  "page": 1,
+                  "bbox": [
+                    340.535,
+                    114.58799999999997,
+                    552.4119285714286,
+                    193.63800000000003
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "table",
+                    "table_rows": [
+                      [
+                        {
+                          "text": "Invoice Number",
+                          "row": 0,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "INV-3337",
+                          "row": 0,
+                          "col": 1,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Order Number",
+                          "row": 1,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "12345",
+                          "row": 1,
+                          "col": 1,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Invoice Date",
+                          "row": 2,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "January 25, 2016",
+                          "row": 2,
+                          "col": 1,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Due Date",
+                          "row": 3,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "January 31, 2016",
+                          "row": 3,
+                          "col": 1,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Total Due",
+                          "row": 4,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "$93.50",
+                          "row": 4,
+                          "col": 1,
+                          "bbox": null
+                        }
+                      ]
+                    ],
+                    "has_header": true,
+                    "table_index": 1
+                  },
+                  "children": [
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        340.535,
+                        114.58799999999997,
+                        552.4119285714286,
+                        193.63800000000003
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 0
+                      },
+                      "children": [
+                        {
+                          "type": "TH",
+                          "content": "Invoice Number",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Invoice Number"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TH",
+                          "content": "INV-3337",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "INV-3337"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        340.535,
+                        114.58799999999997,
+                        552.4119285714286,
+                        193.63800000000003
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 1
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Order Number",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Order Number"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "12345",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "12345"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        340.535,
+                        114.58799999999997,
+                        552.4119285714286,
+                        193.63800000000003
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 2
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Invoice Date",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 2,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Invoice Date"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "January 25, 2016",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 2,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "January 25, 2016"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        340.535,
+                        114.58799999999997,
+                        552.4119285714286,
+                        193.63800000000003
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 3
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Due Date",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 3,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Due Date"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "January 31, 2016",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 3,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "January 31, 2016"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        340.535,
+                        114.58799999999997,
+                        552.4119285714286,
+                        193.63800000000003
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 4
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Total Due",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 4,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Total Due"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "$93.50",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 4,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "$93.50"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "P",
+                  "content": "Invoice NumberINV-3337",
+                  "page": 1,
+                  "bbox": [
+                    348.4100036621094,
+                    118.822998046875,
+                    489.1061706542969,
+                    127.62300109863281
+                  ],
+                  "spans": [
+                    {
+                      "text": "Invoice Number",
+                      "bbox": [
+                        348.4100036621094,
+                        118.822998046875,
+                        410.027587890625,
+                        127.62300109863281
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 14,
+                      "matrix": null
+                    },
+                    {
+                      "text": "INV-3337",
+                      "bbox": [
+                        451.93499755859375,
+                        118.822998046875,
+                        489.1061706542969,
+                        127.62300109863281
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 14,
+                      "end": 22,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Invoice NumberINV-3337",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Invoice NumberINV-3337",
+                    "title": "Invoice Number",
+                    "summary": "This paragraph provides the invoice number for the document, which is INV-3337."
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "From:DEMO - Sliced InvoicesSuite 5A-1204123 Somewhere StreetYour City AZ 12345admin@slicedinvoices.com",
+                  "page": 1,
+                  "bbox": [
+                    42.52000045776367,
+                    124.4520263671875,
+                    148.76239013671875,
+                    195.9860382080078
+                  ],
+                  "spans": [
+                    {
+                      "text": "From:",
+                      "bbox": [
+                        42.52000045776367,
+                        124.4520263671875,
+                        67.45040130615234,
+                        133.2520294189453
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 5,
+                      "matrix": null
+                    },
+                    {
+                      "text": "DEMO - Sliced Invoices",
+                      "bbox": [
+                        42.52000045776367,
+                        136.9000244140625,
+                        135.43040466308594,
+                        145.7000274658203
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3373751,
+                      "start": 5,
+                      "end": 27,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Suite 5A-1204",
+                      "bbox": [
+                        42.52000045776367,
+                        149.47198486328125,
+                        98.28559875488281,
+                        158.27198791503906
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 27,
+                      "end": 40,
+                      "matrix": null
+                    },
+                    {
+                      "text": "123 Somewhere Street",
+                      "bbox": [
+                        42.52000045776367,
+                        162.04302978515625,
+                        132.51759338378906,
+                        170.84303283691406
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 40,
+                      "end": 60,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Your City AZ 12345",
+                      "bbox": [
+                        42.52000045776367,
+                        174.614013671875,
+                        119.30880737304688,
+                        183.4140167236328
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 60,
+                      "end": 78,
+                      "matrix": null
+                    },
+                    {
+                      "text": "admin@slicedinvoices.com",
+                      "bbox": [
+                        42.52000045776367,
+                        187.18603515625,
+                        148.76239013671875,
+                        195.9860382080078
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 78,
+                      "end": 102,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "From:DEMO - Sliced InvoicesSuite 5A-1204123 Somewhere StreetYour City AZ 12345admin@slicedinvoices.com",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "From:DEMO - Sliced InvoicesSuite 5A-1204123 Somewhere StreetYour City AZ 12345admin@slicedinvoices.com",
+                    "title": "Sender Contact Information",
+                    "summary": "This paragraph contains the sender's company name 'DEMO - Sliced Invoices', their suite and street address 'Suite 5A-1204, 123 Somewhere Street, Your City AZ 12345', and their administrative email address 'admin@slicedinvoices.com'."
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Order Number12345",
+                  "page": 1,
+                  "bbox": [
+                    348.4100036621094,
+                    134.63299560546875,
+                    476.3989562988281,
+                    143.43299865722656
+                  ],
+                  "spans": [
+                    {
+                      "text": "Order Number",
+                      "bbox": [
+                        348.4100036621094,
+                        134.63299560546875,
+                        404.6419677734375,
+                        143.43299865722656
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 12,
+                      "matrix": null
+                    },
+                    {
+                      "text": "12345",
+                      "bbox": [
+                        451.93499755859375,
+                        134.63299560546875,
+                        476.3989562988281,
+                        143.43299865722656
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 12,
+                      "end": 17,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Order Number12345",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "alt": "",
+                    "lang": "en",
+                    "actualText": "Order Number12345",
+                    "title": "Order Number",
+                    "summary": "This paragraph displays the order number '12345'."
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Invoice DateJanuary 25, 2016",
+                  "page": 1,
+                  "bbox": [
+                    348.4100036621094,
+                    150.4429931640625,
+                    519.9325561523438,
+                    159.2429962158203
+                  ],
+                  "spans": [
+                    {
+                      "text": "Invoice Date",
+                      "bbox": [
+                        348.4100036621094,
+                        150.4429931640625,
+                        397.3204040527344,
+                        159.2429962158203
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 12,
+                      "matrix": null
+                    },
+                    {
+                      "text": "January 25, 2016",
+                      "bbox": [
+                        451.93499755859375,
+                        150.4429931640625,
+                        519.9325561523438,
+                        159.2429962158203
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 12,
+                      "end": 28,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Invoice DateJanuary 25, 2016",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Invoice Date January 25, 2016",
+                    "title": "Invoice Date",
+                    "summary": "This paragraph specifies the date the invoice was issued, which is January 25, 2016."
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Due DateJanuary 31, 2016",
+                  "page": 1,
+                  "bbox": [
+                    348.4100036621094,
+                    166.25299072265625,
+                    519.9325561523438,
+                    175.05299377441406
+                  ],
+                  "spans": [
+                    {
+                      "text": "Due Date",
+                      "bbox": [
+                        348.4100036621094,
+                        166.25299072265625,
+                        385.5812072753906,
+                        175.05299377441406
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 8,
+                      "matrix": null
+                    },
+                    {
+                      "text": "January 31, 2016",
+                      "bbox": [
+                        451.93499755859375,
+                        166.25299072265625,
+                        519.9325561523438,
+                        175.05299377441406
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 8,
+                      "end": 24,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Due DateJanuary 31, 2016",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "alt": "",
+                    "lang": "en",
+                    "actualText": "Due DateJanuary 31, 2016",
+                    "title": "Due Date Information",
+                    "summary": "This paragraph specifies the due date as January 31, 2016."
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Total Due$93.50",
+                  "page": 1,
+                  "bbox": [
+                    348.4100036621094,
+                    182.18603515625,
+                    478.8453674316406,
+                    190.9860382080078
+                  ],
+                  "spans": [
+                    {
+                      "text": "Total Due",
+                      "bbox": [
+                        348.4100036621094,
+                        182.18603515625,
+                        388.5028076171875,
+                        190.9860382080078
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 9,
+                      "matrix": null
+                    },
+                    {
+                      "text": "$93.50",
+                      "bbox": [
+                        451.93499755859375,
+                        182.18603515625,
+                        478.8453674316406,
+                        190.9860382080078
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 9,
+                      "end": 15,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Total Due$93.50",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Total Due$93.50"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "To:Test Business123 Somewhere StMelbourne, VIC 3000test@test.com",
+                  "page": 1,
+                  "bbox": [
+                    42.52000045776367,
+                    234.2490234375,
+                    125.67121124267578,
+                    293.21197509765625
+                  ],
+                  "spans": [
+                    {
+                      "text": "To:",
+                      "bbox": [
+                        42.52000045776367,
+                        234.2490234375,
+                        56.204002380371094,
+                        243.0490264892578
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Test Business",
+                      "bbox": [
+                        42.52000045776367,
+                        246.697021484375,
+                        97.78400421142578,
+                        255.4970245361328
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 3,
+                      "end": 16,
+                      "matrix": null
+                    },
+                    {
+                      "text": "123 Somewhere St",
+                      "bbox": [
+                        42.52000045776367,
+                        259.26904296875,
+                        117.35519409179688,
+                        268.06903076171875
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 16,
+                      "end": 32,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Melbourne, VIC 3000",
+                      "bbox": [
+                        42.52000045776367,
+                        271.84002685546875,
+                        125.67121124267578,
+                        280.6400146484375
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 32,
+                      "end": 51,
+                      "matrix": null
+                    },
+                    {
+                      "text": "test@test.com",
+                      "bbox": [
+                        42.52000045776367,
+                        284.4119873046875,
+                        98.89281463623047,
+                        293.21197509765625
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 51,
+                      "end": 64,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "To:Test Business123 Somewhere StMelbourne, VIC 3000test@test.com",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "alt": "",
+                    "lang": "en",
+                    "actualText": "To:Test Business123 Somewhere StMelbourne, VIC 3000test@test.com",
+                    "title": "Recipient Contact Information",
+                    "summary": "This paragraph contains the recipient's business name, street address, city, state, postal code, and email address."
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "H1",
+              "content": "Paid",
+              "page": 1,
+              "bbox": [
+                171.03750610351562,
+                266.20684814453125,
+                434.880615234375,
+                530.0499877929688
+              ],
+              "spans": [
+                {
+                  "text": "Paid",
+                  "bbox": [
+                    171.03750610351562,
+                    266.20684814453125,
+                    434.880615234375,
+                    530.0499877929688
+                  ],
+                  "font": "Helvetica-Bold",
+                  "size": 119.90054321289062,
+                  "color": 0,
+                  "start": 0,
+                  "end": 4,
+                  "matrix": null
+                }
+              ],
+              "metadata": {
+                "node_type": "heading1",
+                "original_text": "Paid",
+                "average_font_size": 119.90054321289062,
+                "max_font_size": 119.90054321289062,
+                "min_font_size": 119.90054321289062,
+                "level": 1
+              },
+              "attributes": {
+                "alt": "",
+                "lang": "en",
+                "actualText": "Paid",
+                "title": "Paid",
+                "summary": "This is a main heading indicating a section about paid items or status."
+              },
+              "children": [
+                {
+                  "type": "P",
+                  "content": "Hrs/QtyServiceRate/PriceAdjustSub Total",
+                  "page": 1,
+                  "bbox": [
+                    52.86199951171875,
+                    332.8500061035156,
+                    544.5107421875,
+                    341.6499938964844
+                  ],
+                  "spans": [
+                    {
+                      "text": "Hrs/Qty",
+                      "bbox": [
+                        52.86199951171875,
+                        332.8500061035156,
+                        84.64759826660156,
+                        341.6499938964844
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 7,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Service",
+                      "bbox": [
+                        102.48999786376953,
+                        332.8500061035156,
+                        133.8004150390625,
+                        341.6499938964844
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 7,
+                      "end": 14,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Rate/Price",
+                      "bbox": [
+                        346.8739929199219,
+                        332.8500061035156,
+                        389.9147644042969,
+                        341.6499938964844
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 14,
+                      "end": 24,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Adjust",
+                      "bbox": [
+                        439.7650146484375,
+                        332.8500061035156,
+                        467.1418151855469,
+                        341.6499938964844
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 24,
+                      "end": 30,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Sub Total",
+                      "bbox": [
+                        504.4179992675781,
+                        332.8500061035156,
+                        544.5107421875,
+                        341.6499938964844
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 30,
+                      "end": 39,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Hrs/QtyServiceRate/PriceAdjustSub Total",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Hrs/QtyServiceRate/PriceAdjustSub Total"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "1.00Web DesignThis is a sample description...$85.000.00%$85.00",
+                  "page": 1,
+                  "bbox": [
+                    60.19200134277344,
+                    352.2870178222656,
+                    544.510498046875,
+                    370.6056213378906
+                  ],
+                  "spans": [
+                    {
+                      "text": "1.00",
+                      "bbox": [
+                        60.19200134277344,
+                        357.03900146484375,
+                        77.31680297851562,
+                        365.8389892578125
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 4,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Web Design",
+                      "bbox": [
+                        102.48999786376953,
+                        352.2870178222656,
+                        150.41481018066406,
+                        361.0870056152344
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 4,
+                      "end": 14,
+                      "matrix": null
+                    },
+                    {
+                      "text": "This is a sample description...",
+                      "bbox": [
+                        102.48999786376953,
+                        362.6856384277344,
+                        206.8043670654297,
+                        370.6056213378906
+                      ],
+                      "font": "Helvetica",
+                      "size": 7.920000076293945,
+                      "color": 10066329,
+                      "start": 14,
+                      "end": 45,
+                      "matrix": null
+                    },
+                    {
+                      "text": "$85.00",
+                      "bbox": [
+                        363.0039978027344,
+                        357.03900146484375,
+                        389.91436767578125,
+                        365.8389892578125
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 45,
+                      "end": 51,
+                      "matrix": null
+                    },
+                    {
+                      "text": "0.00%",
+                      "bbox": [
+                        442.1940002441406,
+                        357.03900146484375,
+                        467.1419982910156,
+                        365.8389892578125
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 51,
+                      "end": 56,
+                      "matrix": null
+                    },
+                    {
+                      "text": "$85.00",
+                      "bbox": [
+                        517.5999755859375,
+                        357.03900146484375,
+                        544.510498046875,
+                        365.8389892578125
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 56,
+                      "end": 62,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "1.00Web DesignThis is a sample description...$85.000.00%$85.00",
+                    "average_font_size": 8.65333350499471,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 7.920000076293945,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "1.00Web DesignThis is a sample description...$85.000.00%$85.00",
+                    "title": "Product Listing Item",
+                    "summary": "This paragraph represents a product or service listing, including an item number '1.00', the product name 'Web Design', a sample description, an original price of $85.00, a 0.00% discount, and a final price of $85.00."
+                  },
+                  "children": []
+                },
+                {
+                  "type": "Table",
+                  "content": "",
+                  "page": 1,
+                  "bbox": [
+                    340.535,
+                    389.116,
+                    552.4119285714286,
+                    436.546
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "table",
+                    "table_rows": [
+                      [
+                        {
+                          "text": "Sub Total",
+                          "row": 0,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "$85.00",
+                          "row": 0,
+                          "col": 1,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Tax",
+                          "row": 1,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "$8.50",
+                          "row": 1,
+                          "col": 1,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Total",
+                          "row": 2,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "$93.50",
+                          "row": 2,
+                          "col": 1,
+                          "bbox": null
+                        }
+                      ]
+                    ],
+                    "has_header": true,
+                    "table_index": 2
+                  },
+                  "children": [
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        340.535,
+                        389.116,
+                        552.4119285714286,
+                        436.546
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 0
+                      },
+                      "children": [
+                        {
+                          "type": "TH",
+                          "content": "Sub Total",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Sub Total"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TH",
+                          "content": "$85.00",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "$85.00"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        340.535,
+                        389.116,
+                        552.4119285714286,
+                        436.546
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 1
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Tax",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Tax"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "$8.50",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "$8.50"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        340.535,
+                        389.116,
+                        552.4119285714286,
+                        436.546
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 2
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Total",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 2,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Total"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "$93.50",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 2,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "$93.50"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "P",
+                  "content": "Sub Total$85.00",
+                  "page": 1,
+                  "bbox": [
+                    397.3030090332031,
+                    393.35101318359375,
+                    544.510498046875,
+                    402.1510009765625
+                  ],
+                  "spans": [
+                    {
+                      "text": "Sub Total",
+                      "bbox": [
+                        397.3030090332031,
+                        393.35101318359375,
+                        434.9670104980469,
+                        402.1510009765625
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 9,
+                      "matrix": null
+                    },
+                    {
+                      "text": "$85.00",
+                      "bbox": [
+                        517.5999755859375,
+                        393.35101318359375,
+                        544.510498046875,
+                        402.1510009765625
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 9,
+                      "end": 15,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Sub Total$85.00",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "alt": "",
+                    "lang": "en",
+                    "actualText": "Sub Total$85.00",
+                    "title": "Sub Total",
+                    "summary": "This paragraph displays the subtotal amount of items or services."
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Tax$8.50",
+                  "page": 1,
+                  "bbox": [
+                    420.2980041503906,
+                    409.1610107421875,
+                    544.5106811523438,
+                    417.96099853515625
+                  ],
+                  "spans": [
+                    {
+                      "text": "Tax",
+                      "bbox": [
+                        420.2980041503906,
+                        409.1610107421875,
+                        434.96759033203125,
+                        417.96099853515625
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "$8.50",
+                      "bbox": [
+                        522.4929809570312,
+                        409.1610107421875,
+                        544.5106811523438,
+                        417.96099853515625
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 3,
+                      "end": 8,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Tax$8.50",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "alt": "",
+                    "lang": "en",
+                    "actualText": "Tax$8.50",
+                    "title": "Tax amount",
+                    "summary": "This paragraph represents a tax amount of $8.50."
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Total$93.50",
+                  "page": 1,
+                  "bbox": [
+                    413.9440002441406,
+                    425.0940246582031,
+                    544.510498046875,
+                    433.8940124511719
+                  ],
+                  "spans": [
+                    {
+                      "text": "Total",
+                      "bbox": [
+                        413.9440002441406,
+                        425.0940246582031,
+                        434.9671936035156,
+                        433.8940124511719
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 5,
+                      "matrix": null
+                    },
+                    {
+                      "text": "$93.50",
+                      "bbox": [
+                        517.5999755859375,
+                        425.0940246582031,
+                        544.510498046875,
+                        433.8940124511719
+                      ],
+                      "font": "Helvetica-Bold",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 5,
+                      "end": 11,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Total$93.50",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Total$93.50",
+                    "title": "Total amount",
+                    "summary": "This paragraph represents a total monetary value of $93.50."
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "ANZ BankACC # 1234 1234BSB # 4321 432",
+                  "page": 1,
+                  "bbox": [
+                    42.52000045776367,
+                    471.8910217285156,
+                    112.47120666503906,
+                    505.8340148925781
+                  ],
+                  "spans": [
+                    {
+                      "text": "ANZ Bank",
+                      "bbox": [
+                        42.52000045776367,
+                        471.8910217285156,
+                        82.6216049194336,
+                        480.6910095214844
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 8,
+                      "matrix": null
+                    },
+                    {
+                      "text": "ACC # 1234 1234",
+                      "bbox": [
+                        42.52000045776367,
+                        484.4630126953125,
+                        112.47120666503906,
+                        493.26300048828125
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 8,
+                      "end": 23,
+                      "matrix": null
+                    },
+                    {
+                      "text": "BSB # 4321 432",
+                      "bbox": [
+                        42.52000045776367,
+                        497.0340270996094,
+                        106.61041259765625,
+                        505.8340148925781
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 23,
+                      "end": 37,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "ANZ BankACC # 1234 1234BSB # 4321 432",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "ANZ BankACC # 1234 1234BSB # 4321 432",
+                    "title": "Bank Account Details",
+                    "summary": "This paragraph contains bank account information for ANZ Bank, including the account number and BSB number."
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Payment is due within 30 days from date of invoice. Late payment is subject to fees of 5% per month.Thanks for choosing DEMO - Sliced Invoices | admin@slicedinvoices.comPage 1/1",
+                  "page": 1,
+                  "bbox": [
+                    42.52000045776367,
+                    773.7816162109375,
+                    436.2673034667969,
+                    807.724609375
+                  ],
+                  "spans": [
+                    {
+                      "text": "Payment is due within 30 days from date of invoice. Late payment is subject to fees of 5% per month.",
+                      "bbox": [
+                        42.52000045776367,
+                        773.7816162109375,
+                        436.2673034667969,
+                        782.5816040039062
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 0,
+                      "end": 100,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Thanks for choosing ",
+                      "bbox": [
+                        42.52000045776367,
+                        786.3535766601562,
+                        124.20160675048828,
+                        795.153564453125
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 100,
+                      "end": 120,
+                      "matrix": null
+                    },
+                    {
+                      "text": "DEMO - Sliced Invoices",
+                      "bbox": [
+                        124.20099639892578,
+                        786.3535766601562,
+                        217.11138916015625,
+                        795.153564453125
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3373751,
+                      "start": 120,
+                      "end": 142,
+                      "matrix": null
+                    },
+                    {
+                      "text": " | ",
+                      "bbox": [
+                        217.11199951171875,
+                        786.3535766601562,
+                        224.29278564453125,
+                        795.153564453125
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 142,
+                      "end": 145,
+                      "matrix": null
+                    },
+                    {
+                      "text": "admin@slicedinvoices.com",
+                      "bbox": [
+                        224.29200744628906,
+                        786.3535766601562,
+                        330.534423828125,
+                        795.153564453125
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3373751,
+                      "start": 145,
+                      "end": 169,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Page 1/1",
+                      "bbox": [
+                        42.52000045776367,
+                        798.9246215820312,
+                        77.74640655517578,
+                        807.724609375
+                      ],
+                      "font": "Helvetica",
+                      "size": 8.800000190734863,
+                      "color": 3355443,
+                      "start": 169,
+                      "end": 177,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Payment is due within 30 days from date of invoice. Late payment is subject to fees of 5% per month.Thanks for choosing DEMO - Sliced Invoices | admin@slicedinvoices.comPage 1/1",
+                    "average_font_size": 8.800000190734863,
+                    "max_font_size": 8.800000190734863,
+                    "min_font_size": 8.800000190734863,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Payment is due within 30 days from date of invoice. Late payment is subject to fees of 5% per month.Thanks for choosing DEMO - Sliced Invoices | admin@slicedinvoices.comPage 1/1",
+                    "title": "Payment Terms and Contact Information",
+                    "summary": "This paragraph provides essential information regarding payment terms, including the due date and late payment fees. It also contains a thank you message, the company name 'DEMO - Sliced Invoices', a contact email address 'admin@slicedinvoices.com', and the document's page number 'Page 1/1'."
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

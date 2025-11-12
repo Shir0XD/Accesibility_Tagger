@@ -1,0 +1,115 @@
+{
+  "tag_type": "P",
+  "content": "100 Ibuprofen (BPXPO-00538) 0.99 99.00",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "100 Ibuprofen (BPXPO-00538) 0.99 99.00"
+  },
+  "bbox": [
+    91.8239974975586,
+    724.6709594726562,
+    549.56201171875,
+    734.7059936523438
+  ],
+  "spans": [
+    {
+      "text": "100 ",
+      "bbox": [
+        91.8239974975586,
+        724.6709594726562,
+        109.9219970703125,
+        734.7059936523438
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 4,
+      "matrix": null
+    },
+    {
+      "text": "Ibuprofen",
+      "bbox": [
+        155.89999389648438,
+        724.6709594726562,
+        195.5089569091797,
+        734.7059936523438
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 4,
+      "end": 13,
+      "matrix": null
+    },
+    {
+      "text": " (BPXPO-00538)",
+      "bbox": [
+        195.88999938964844,
+        727.385986328125,
+        243.3679962158203,
+        734.0759887695312
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 13,
+      "end": 27,
+      "matrix": null
+    },
+    {
+      "text": " ",
+      "bbox": [
+        243.52999877929688,
+        724.6709594726562,
+        246.03199768066406,
+        734.7059936523438
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 27,
+      "end": 28,
+      "matrix": null
+    },
+    {
+      "text": "0.99 ",
+      "bbox": [
+        461.260009765625,
+        724.6709594726562,
+        482.12200927734375,
+        734.7059936523438
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 28,
+      "end": 33,
+      "matrix": null
+    },
+    {
+      "text": "99.00 ",
+      "bbox": [
+        523.5399780273438,
+        724.6709594726562,
+        549.56201171875,
+        734.7059936523438
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 33,
+      "end": 39,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "100 Ibuprofen (BPXPO-00538) 0.99 99.00 ",
+    "average_font_size": 8.5,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "tag_type": "H2",
+  "content": "THANK YOU FOR YOUR BUSINESS!",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "THANK YOU FOR YOUR BUSINESS!",
+    "title": "THANK YOU FOR YOUR BUSINESS!"
+  },
+  "bbox": [
+    225.64999389648438,
+    546.2049560546875,
+    388.8520202636719,
+    556.239990234375
+  ],
+  "spans": [
+    {
+      "text": "THANK YOU FOR YOUR BUSINESS! ",
+      "bbox": [
+        225.64999389648438,
+        546.2049560546875,
+        388.8520202636719,
+        556.239990234375
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 29,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "heading2",
+    "original_text": "THANK YOU FOR YOUR BUSINESS! ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": 2
+  }
+}

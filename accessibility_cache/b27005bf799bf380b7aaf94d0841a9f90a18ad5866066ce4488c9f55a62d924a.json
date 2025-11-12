@@ -1,0 +1,70 @@
+{
+  "tag_type": "P",
+  "content": "Make all checks payable to Bioplex If you have any questions concerning this invoice, contact Marianne de la Guillaume, +33 140 260294, marianne.guillaume@bioplex.fr",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Make all checks payable to Bioplex If you have any questions concerning this invoice, contact Marianne de la Guillaume, +33 140 260294, marianne.guillaume@bioplex.fr"
+  },
+  "bbox": [
+    54.0,
+    482.125,
+    484.1620178222656,
+    514.8400268554688
+  ],
+  "spans": [
+    {
+      "text": "Make all checks payable to Bioplex ",
+      "bbox": [
+        54.0,
+        482.125,
+        203.43199157714844,
+        492.1600036621094
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 35,
+      "matrix": null
+    },
+    {
+      "text": "If you have any questions concerning this invoice, contact Marianne de la Guillaume, +33 140 260294, ",
+      "bbox": [
+        54.0,
+        493.5250244140625,
+        484.1620178222656,
+        503.5600280761719
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 35,
+      "end": 136,
+      "matrix": null
+    },
+    {
+      "text": "marianne.guillaume@bioplex.fr ",
+      "bbox": [
+        54.0,
+        504.8050231933594,
+        186.6020050048828,
+        514.8400268554688
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 136,
+      "end": 166,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Make all checks payable to Bioplex If you have any questions concerning this invoice, contact Marianne de la Guillaume, +33 140 260294, marianne.guillaume@bioplex.fr ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": null
+  }
+}

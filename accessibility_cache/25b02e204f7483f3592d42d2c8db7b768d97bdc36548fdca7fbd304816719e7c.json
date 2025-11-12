@@ -1,0 +1,70 @@
+{
+  "tag_type": "P",
+  "content": "10 Verapamil hydrochloride BPXPN-00066",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "10 Verapamil hydrochloride BPXPN-00066"
+  },
+  "bbox": [
+    94.46399688720703,
+    475.1650085449219,
+    260.072021484375,
+    492.1300048828125
+  ],
+  "spans": [
+    {
+      "text": "10 ",
+      "bbox": [
+        94.46399688720703,
+        478.64501953125,
+        107.4020004272461,
+        488.6800231933594
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Verapamil hydrochloride ",
+      "bbox": [
+        155.89999389648438,
+        475.1650085449219,
+        260.072021484375,
+        485.20001220703125
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 27,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00066 ",
+      "bbox": [
+        155.89999389648438,
+        485.44000244140625,
+        198.8780059814453,
+        492.1300048828125
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 27,
+      "end": 39,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "10 Verapamil hydrochloride BPXPN-00066 ",
+    "average_font_size": 8.0,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

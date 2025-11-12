@@ -1,0 +1,55 @@
+{
+  "tag_type": "P",
+  "content": "zencorporations.de contact@zencorporations.de",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "zencorporations.de contact@zencorporations.de"
+  },
+  "bbox": [
+    321.8900146484375,
+    657.9262084960938,
+    452.118896484375,
+    680.4315795898438
+  ],
+  "spans": [
+    {
+      "text": "zencorporations.de ",
+      "bbox": [
+        321.8900146484375,
+        657.9262084960938,
+        409.7588806152344,
+        669.0316162109375
+      ],
+      "font": "ArialMT",
+      "size": 9.960000038146973,
+      "color": 0,
+      "start": 0,
+      "end": 19,
+      "matrix": null
+    },
+    {
+      "text": "contact@zencorporations.de ",
+      "bbox": [
+        321.8900146484375,
+        669.326171875,
+        452.118896484375,
+        680.4315795898438
+      ],
+      "font": "ArialMT",
+      "size": 9.960000038146973,
+      "color": 0,
+      "start": 19,
+      "end": 46,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "zencorporations.de contact@zencorporations.de ",
+    "average_font_size": 9.960000038146973,
+    "max_font_size": 9.960000038146973,
+    "min_font_size": 9.960000038146973,
+    "level": null
+  }
+}

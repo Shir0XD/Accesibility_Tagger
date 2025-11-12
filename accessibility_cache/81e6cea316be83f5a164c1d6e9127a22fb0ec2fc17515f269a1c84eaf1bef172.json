@@ -1,0 +1,85 @@
+{
+  "tag_type": "P",
+  "content": "Thomas-Mann-Strasse 38 Bonn, 53111",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Thomas-Mann-Strasse 38 Bonn, 53111"
+  },
+  "bbox": [
+    182.3000030517578,
+    646.4061889648438,
+    300.6589050292969,
+    691.9515991210938
+  ],
+  "spans": [
+    {
+      "text": " ",
+      "bbox": [
+        182.3000030517578,
+        646.4061889648438,
+        185.06887817382812,
+        657.5115966796875
+      ],
+      "font": "ArialMT",
+      "size": 9.960000038146973,
+      "color": 12528398,
+      "start": 0,
+      "end": 1,
+      "matrix": null
+    },
+    {
+      "text": "Thomas-Mann-Strasse 38 ",
+      "bbox": [
+        182.3000030517578,
+        657.9262084960938,
+        300.6589050292969,
+        669.0316162109375
+      ],
+      "font": "ArialMT",
+      "size": 9.960000038146973,
+      "color": 0,
+      "start": 1,
+      "end": 24,
+      "matrix": null
+    },
+    {
+      "text": "Bonn, 53111 ",
+      "bbox": [
+        182.3000030517578,
+        669.326171875,
+        241.85887145996094,
+        680.4315795898438
+      ],
+      "font": "ArialMT",
+      "size": 9.960000038146973,
+      "color": 0,
+      "start": 24,
+      "end": 36,
+      "matrix": null
+    },
+    {
+      "text": " ",
+      "bbox": [
+        182.3000030517578,
+        680.84619140625,
+        185.06887817382812,
+        691.9515991210938
+      ],
+      "font": "ArialMT",
+      "size": 9.960000038146973,
+      "color": 12528398,
+      "start": 36,
+      "end": 37,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": " Thomas-Mann-Strasse 38 Bonn, 53111  ",
+    "average_font_size": 9.960000038146973,
+    "max_font_size": 9.960000038146973,
+    "min_font_size": 9.960000038146973,
+    "level": null
+  }
+}

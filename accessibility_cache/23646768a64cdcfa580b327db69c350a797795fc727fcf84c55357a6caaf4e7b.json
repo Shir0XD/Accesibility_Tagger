@@ -1,0 +1,41 @@
+{
+  "tag_type": "H1",
+  "content": "Title Test",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Title Test",
+    "title": "Title Test"
+  },
+  "bbox": [
+    93.72000122070312,
+    73.04850769042969,
+    188.89736938476562,
+    99.41050720214844
+  ],
+  "spans": [
+    {
+      "text": "Title Test ",
+      "bbox": [
+        93.72000122070312,
+        73.04850769042969,
+        188.89736938476562,
+        99.41050720214844
+      ],
+      "font": "CalibriLight",
+      "size": 26.36199951171875,
+      "color": 0,
+      "start": 0,
+      "end": 11,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "heading1",
+    "original_text": "Title Test ",
+    "average_font_size": 26.36199951171875,
+    "max_font_size": 26.36199951171875,
+    "min_font_size": 26.36199951171875,
+    "level": 1
+  }
+}

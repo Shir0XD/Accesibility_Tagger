@@ -8,10 +8,10 @@ This script combines expert classification with structure tree creation in one w
 
 import os
 import sys
-import json
 import logging
 from pathlib import Path
 import subprocess
+from datetime import datetime
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
@@ -37,14 +37,20 @@ def tag_pdf(input_pdf: str, output_name: str):
     logger.info("\n[Step 1/2] Generating expert JSON tags...")
     json_file = generate_json_tags(input_pdf, output_name)
     
+    # Prepare timestamped output path
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    output_dir = Path("output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    output_pdf_path = output_dir / f"{output_name}_{timestamp}.pdf"
+    
     # Step 2: Create tagged PDF with structure tree
-    logger.info("\n[Step 2/2] Creating tagged PDF with MCID structure tree...")
-    tagged_pdf = create_tagged_pdf_from_json(input_pdf, json_file, output_name)
+    logger.info("\n[Step 2/2] Injecting accessibility tags into a new PDF copy...")
+    tagged_pdf = create_tagged_pdf_from_json(input_pdf, json_file, output_pdf_path)
     
     logger.info("\n" + "="*70)
-    logger.info("✅ COMPLETE! Tagged PDF created successfully")
+    logger.info("COMPLETE! Accessibility tags injected successfully")
     logger.info("="*70)
-    logger.info(f"\nOutput file: {tagged_pdf}")
+    logger.info(f"\nTagged file created: {tagged_pdf}")
     logger.info("\nNext steps:")
     logger.info("  1. Open the PDF in Adobe Acrobat Pro")
     logger.info("  2. View → Show/Hide → Tags (Navigation Pane)")
@@ -78,33 +84,29 @@ def generate_json_tags(input_pdf: str, output_name: str) -> str:
         logger.error(f"JSON file not created: {json_file}")
         raise FileNotFoundError(f"JSON tags not created: {json_file}")
     
-    logger.info(f"✓ Generated JSON tags: {json_file}")
+    logger.info(f"Generated JSON tags: {json_file}")
     
     return str(json_file)
 
 
-def create_tagged_pdf_from_json(input_pdf: str, json_file: str, output_name: str) -> str:
-    """Create tagged PDF from JSON tags using advanced MCID version"""
+def create_tagged_pdf_from_json(input_pdf: str, json_file: str, output_pdf: Path) -> str:
+    """Create a tagged PDF from JSON tags into a timestamped file."""
     
-    # Output path
-    output_pdf = Path("output") / f"{output_name}_tagged.pdf"
-    
-    # Run pikepdf version (no element limit)
-    logger.info(f"Running: python create_tagged_pdf_pikepdf.py \"{input_pdf}\" \"{json_file}\" \"{output_pdf}\"")
-    
+    logger.info(f"Running: python create_tagged_pdf_itext.py \"{input_pdf}\" \"{json_file}\" \"{output_pdf}\"")
+
     result = subprocess.run(
-        [sys.executable, "create_tagged_pdf_pikepdf.py", input_pdf, json_file, str(output_pdf)],
+        [sys.executable, "create_tagged_pdf_itext.py", input_pdf, json_file, str(output_pdf)],
         capture_output=True,
         text=True,
-        timeout=120  # 2 minute timeout
+        timeout=180  # allow a little extra time for .NET initialization
     )
-    
+
     if result.returncode != 0:
-        logger.error(f"Error creating tagged PDF: {result.stderr}")
-        raise RuntimeError(f"Failed to create tagged PDF: {result.stderr}")
-    
-    logger.info(f"✓ Created tagged PDF with MCID: {output_pdf}")
-    
+        logger.error(f"Error injecting tags: {result.stderr}")
+        raise RuntimeError(f"Failed to inject accessibility tags: {result.stderr}")
+
+    logger.info(f"Injected tags into: {output_pdf}")
+
     return str(output_pdf)
 
 
@@ -120,7 +122,7 @@ def main():
         print("\nExample:")
         print(f'  python {sys.argv[0]} "Sample PDF/COE-Sample.pdf" "COE_tagged"')
         print("\nThis will create:")
-        print("  - output/COE_tagged_tagged.pdf (tagged PDF)")
+        print("  - output/COE_tagged_<timestamp>.pdf (tagged PDF copy)")
         print("  - accessibility_cache/COE_tagged_tags.json (JSON tags)")
         print("\n" + "="*70 + "\n")
         sys.exit(1)

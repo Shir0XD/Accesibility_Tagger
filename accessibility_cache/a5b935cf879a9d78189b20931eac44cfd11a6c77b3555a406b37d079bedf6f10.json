@@ -1,0 +1,115 @@
+{
+  "tag_type": "P",
+  "content": "TO: Roger Bigot bonbono 4 Rue des Cites Aubervilliers, Seine-Saint-Denis, 93300 Phone: +33 148 340990",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "TO: Roger Bigot bonbono 4 Rue des Cites Aubervilliers, Seine-Saint-Denis, 93300 Phone: +33 148 340990"
+  },
+  "bbox": [
+    59.400001525878906,
+    133.83497619628906,
+    226.3520050048828,
+    200.74998474121094
+  ],
+  "spans": [
+    {
+      "text": "TO: ",
+      "bbox": [
+        59.400001525878906,
+        133.83497619628906,
+        78.00599670410156,
+        143.86997985839844
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 4,
+      "matrix": null
+    },
+    {
+      "text": "Roger Bigot ",
+      "bbox": [
+        59.400001525878906,
+        145.11500549316406,
+        111.60199737548828,
+        155.15000915527344
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 4,
+      "end": 16,
+      "matrix": null
+    },
+    {
+      "text": "bonbono ",
+      "bbox": [
+        59.400001525878906,
+        156.5149688720703,
+        98.40599822998047,
+        166.5499725341797
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 16,
+      "end": 24,
+      "matrix": null
+    },
+    {
+      "text": "4 Rue des Cites ",
+      "bbox": [
+        59.400001525878906,
+        167.9149932861328,
+        129.0019989013672,
+        177.9499969482422
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 24,
+      "end": 40,
+      "matrix": null
+    },
+    {
+      "text": "Aubervilliers, Seine-Saint-Denis, 93300 ",
+      "bbox": [
+        59.400001525878906,
+        179.3150177001953,
+        226.3520050048828,
+        189.3500213623047
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 40,
+      "end": 80,
+      "matrix": null
+    },
+    {
+      "text": "Phone: +33 148 340990 ",
+      "bbox": [
+        59.400001525878906,
+        190.71498107910156,
+        162.48199462890625,
+        200.74998474121094
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 80,
+      "end": 102,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "TO: Roger Bigot bonbono 4 Rue des Cites Aubervilliers, Seine-Saint-Denis, 93300 Phone: +33 148 340990 ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": null
+  }
+}

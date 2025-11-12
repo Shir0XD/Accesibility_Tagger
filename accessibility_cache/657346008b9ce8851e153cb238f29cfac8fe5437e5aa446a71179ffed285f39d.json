@@ -1,0 +1,55 @@
+{
+  "tag_type": "P",
+  "content": "Instructions None",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Instructions None"
+  },
+  "bbox": [
+    36.0,
+    239.16619873046875,
+    96.03288269042969,
+    260.6600341796875
+  ],
+  "spans": [
+    {
+      "text": "Instructions ",
+      "bbox": [
+        36.0,
+        239.16619873046875,
+        96.03288269042969,
+        250.27159118652344
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.960000038146973,
+      "color": 4210752,
+      "start": 0,
+      "end": 13,
+      "matrix": null
+    },
+    {
+      "text": "None ",
+      "bbox": [
+        36.0,
+        250.62501525878906,
+        59.981998443603516,
+        260.6600341796875
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 12528398,
+      "start": 13,
+      "end": 18,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Instructions None ",
+    "average_font_size": 9.480000019073486,
+    "max_font_size": 9.960000038146973,
+    "min_font_size": 9.0,
+    "level": null
+  }
+}

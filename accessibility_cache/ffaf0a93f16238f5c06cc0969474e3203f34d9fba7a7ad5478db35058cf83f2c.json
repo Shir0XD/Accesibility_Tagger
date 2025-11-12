@@ -1,0 +1,55 @@
+{
+  "tag_type": "P",
+  "content": "Bioplex we love chemistry",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Bioplex we love chemistry"
+  },
+  "bbox": [
+    59.400001525878906,
+    54.42002868652344,
+    136.802001953125,
+    79.39202117919922
+  ],
+  "spans": [
+    {
+      "text": "Bioplex ",
+      "bbox": [
+        59.400001525878906,
+        54.42002868652344,
+        107.51599884033203,
+        67.8000259399414
+      ],
+      "font": "Arial-BoldMT",
+      "size": 12.0,
+      "color": 0,
+      "start": 0,
+      "end": 8,
+      "matrix": null
+    },
+    {
+      "text": "we love chemistry ",
+      "bbox": [
+        59.400001525878906,
+        69.3750228881836,
+        136.802001953125,
+        79.39202117919922
+      ],
+      "font": "Arial-ItalicMT",
+      "size": 9.0,
+      "color": 5855577,
+      "start": 8,
+      "end": 26,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Bioplex we love chemistry ",
+    "average_font_size": 10.5,
+    "max_font_size": 12.0,
+    "min_font_size": 9.0,
+    "level": null
+  }
+}

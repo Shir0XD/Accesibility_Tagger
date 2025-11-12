@@ -1,0 +1,70 @@
+{
+  "tag_type": "P",
+  "content": "10 Losartan Potassium BPXPN-00047",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "10 Losartan Potassium BPXPN-00047"
+  },
+  "bbox": [
+    94.46399688720703,
+    147.87501525878906,
+    241.5919952392578,
+    164.8400115966797
+  ],
+  "spans": [
+    {
+      "text": "10 ",
+      "bbox": [
+        94.46399688720703,
+        151.23500061035156,
+        107.4020004272461,
+        161.27000427246094
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Losartan Potassium ",
+      "bbox": [
+        155.89999389648438,
+        147.87501525878906,
+        241.5919952392578,
+        157.91001892089844
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 22,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00047 ",
+      "bbox": [
+        155.89999389648438,
+        158.1500244140625,
+        198.8780059814453,
+        164.8400115966797
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 22,
+      "end": 34,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "10 Losartan Potassium BPXPN-00047 ",
+    "average_font_size": 8.0,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

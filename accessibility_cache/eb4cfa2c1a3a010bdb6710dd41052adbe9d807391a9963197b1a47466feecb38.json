@@ -1,0 +1,85 @@
+{
+  "tag_type": "P",
+  "content": "To La Galerie 4 Rue Courtois Lille, Nord, 59000",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "To La Galerie 4 Rue Courtois Lille, Nord, 59000"
+  },
+  "bbox": [
+    36.0,
+    138.606201171875,
+    109.08200073242188,
+    182.86997985839844
+  ],
+  "spans": [
+    {
+      "text": "To ",
+      "bbox": [
+        36.0,
+        138.606201171875,
+        51.008880615234375,
+        149.7115936279297
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.960000038146973,
+      "color": 4210752,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "La Galerie ",
+      "bbox": [
+        36.0,
+        150.0349884033203,
+        80.0459976196289,
+        160.0699920654297
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 12528398,
+      "start": 3,
+      "end": 14,
+      "matrix": null
+    },
+    {
+      "text": "4 Rue Courtois ",
+      "bbox": [
+        36.0,
+        161.4350128173828,
+        98.5260009765625,
+        171.4700164794922
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 12528398,
+      "start": 14,
+      "end": 29,
+      "matrix": null
+    },
+    {
+      "text": "Lille, Nord, 59000 ",
+      "bbox": [
+        36.0,
+        172.83497619628906,
+        109.08200073242188,
+        182.86997985839844
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 12528398,
+      "start": 29,
+      "end": 48,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "To La Galerie 4 Rue Courtois Lille, Nord, 59000 ",
+    "average_font_size": 9.240000009536743,
+    "max_font_size": 9.960000038146973,
+    "min_font_size": 9.0,
+    "level": null
+  }
+}

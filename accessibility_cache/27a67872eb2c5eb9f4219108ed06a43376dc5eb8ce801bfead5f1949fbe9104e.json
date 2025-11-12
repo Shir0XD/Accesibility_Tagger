@@ -1,0 +1,70 @@
+{
+  "tag_type": "P",
+  "content": "15 Ampicillin sodium BPXPN-00050",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "15 Ampicillin sodium BPXPN-00050"
+  },
+  "bbox": [
+    94.46399688720703,
+    322.5050048828125,
+    231.39199829101562,
+    339.4700012207031
+  ],
+  "spans": [
+    {
+      "text": "15 ",
+      "bbox": [
+        94.46399688720703,
+        325.9850158691406,
+        107.4020004272461,
+        336.02001953125
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Ampicillin sodium ",
+      "bbox": [
+        155.89999389648438,
+        322.5050048828125,
+        231.39199829101562,
+        332.5400085449219
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 21,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00050 ",
+      "bbox": [
+        155.89999389648438,
+        332.7799987792969,
+        198.8780059814453,
+        339.4700012207031
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 21,
+      "end": 33,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "15 Ampicillin sodium BPXPN-00050 ",
+    "average_font_size": 8.0,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

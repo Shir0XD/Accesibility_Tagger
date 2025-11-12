@@ -1,0 +1,19 @@
+{
+  "tag_type": "LI",
+  "content": "Waste-to-Energy Conversion",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Waste-to-Energy Conversion"
+  },
+  "bbox": [
+    93.72000122070312,
+    133.71548461914062,
+    241.42494201660156,
+    188.1025390625
+  ],
+  "spans": [],
+  "metadata": {
+    "node_type": "list_item"
+  }
+}

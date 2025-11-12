@@ -1,0 +1,70 @@
+{
+  "tag_type": "P",
+  "content": "Product Unit Price [EUR] Total [EUR]",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Product Unit Price [EUR] Total [EUR]"
+  },
+  "bbox": [
+    127.58000183105469,
+    280.0987854003906,
+    556.6090698242188,
+    292.40838623046875
+  ],
+  "spans": [
+    {
+      "text": "Product ",
+      "bbox": [
+        127.58000183105469,
+        280.0987854003906,
+        168.56912231445312,
+        292.40838623046875
+      ],
+      "font": "ArialMT",
+      "size": 11.039999961853027,
+      "color": 4210752,
+      "start": 0,
+      "end": 8,
+      "matrix": null
+    },
+    {
+      "text": "Unit Price [EUR] ",
+      "bbox": [
+        397.6300048828125,
+        280.0987854003906,
+        480.7691345214844,
+        292.40838623046875
+      ],
+      "font": "ArialMT",
+      "size": 11.039999961853027,
+      "color": 4210752,
+      "start": 8,
+      "end": 25,
+      "matrix": null
+    },
+    {
+      "text": "Total [EUR] ",
+      "bbox": [
+        496.6600036621094,
+        280.0987854003906,
+        556.6090698242188,
+        292.40838623046875
+      ],
+      "font": "ArialMT",
+      "size": 11.039999961853027,
+      "color": 4210752,
+      "start": 25,
+      "end": 37,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Product Unit Price [EUR] Total [EUR] ",
+    "average_font_size": 11.039999961853027,
+    "max_font_size": 11.039999961853027,
+    "min_font_size": 11.039999961853027,
+    "level": null
+  }
+}

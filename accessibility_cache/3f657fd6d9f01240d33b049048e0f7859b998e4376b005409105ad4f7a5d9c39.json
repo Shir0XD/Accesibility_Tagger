@@ -1,0 +1,100 @@
+{
+  "tag_type": "P",
+  "content": "25 Bicalutamide (BPXPO-00538) BPXPN-00049",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "25 Bicalutamide (BPXPO-00538) BPXPN-00049"
+  },
+  "bbox": [
+    94.46399688720703,
+    297.5450134277344,
+    260.1920166015625,
+    314.510009765625
+  ],
+  "spans": [
+    {
+      "text": "25 ",
+      "bbox": [
+        94.46399688720703,
+        301.0250244140625,
+        107.4020004272461,
+        311.0600280761719
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Bicalutamide",
+      "bbox": [
+        155.89999389648438,
+        297.5450134277344,
+        209.5129852294922,
+        307.58001708984375
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 15,
+      "matrix": null
+    },
+    {
+      "text": " (BPXPO-00538)",
+      "bbox": [
+        209.92999267578125,
+        300.260009765625,
+        257.5279846191406,
+        306.95001220703125
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 15,
+      "end": 29,
+      "matrix": null
+    },
+    {
+      "text": " ",
+      "bbox": [
+        257.69000244140625,
+        297.5450134277344,
+        260.1920166015625,
+        307.58001708984375
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 29,
+      "end": 30,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00049 ",
+      "bbox": [
+        155.89999389648438,
+        307.82000732421875,
+        198.8780059814453,
+        314.510009765625
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 30,
+      "end": 42,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "25 Bicalutamide (BPXPO-00538) BPXPN-00049 ",
+    "average_font_size": 7.8,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

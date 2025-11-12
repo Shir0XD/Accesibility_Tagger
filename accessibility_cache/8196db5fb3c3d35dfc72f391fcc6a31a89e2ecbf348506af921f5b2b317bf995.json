@@ -1,0 +1,40 @@
+{
+  "tag_type": "P",
+  "content": "Queen Anne's Lace",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Queen Anne's Lace"
+  },
+  "bbox": [
+    127.58000183105469,
+    124.93997192382812,
+    215.18504333496094,
+    135.97996520996094
+  ],
+  "spans": [
+    {
+      "text": "Queen Anne's Lace ",
+      "bbox": [
+        127.58000183105469,
+        124.93997192382812,
+        215.18504333496094,
+        135.97996520996094
+      ],
+      "font": "Calibri",
+      "size": 11.039999961853027,
+      "color": 0,
+      "start": 0,
+      "end": 18,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Queen Anne's Lace ",
+    "average_font_size": 11.039999961853027,
+    "max_font_size": 11.039999961853027,
+    "min_font_size": 11.039999961853027,
+    "level": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "tag_type": "P",
+  "content": "Marianne de la Guillaume BPXPO-00536 Due after 30 days",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Marianne de la Guillaume BPXPO-00536 Due after 30 days"
+  },
+  "bbox": [
+    65.06400299072266,
+    321.7850036621094,
+    519.802001953125,
+    331.82000732421875
+  ],
+  "spans": [
+    {
+      "text": "Marianne de la Guillaume ",
+      "bbox": [
+        65.06400299072266,
+        321.7850036621094,
+        180.8419952392578,
+        331.82000732421875
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 25,
+      "matrix": null
+    },
+    {
+      "text": "BPXPO-00536 ",
+      "bbox": [
+        274.6099853515625,
+        321.7850036621094,
+        338.3320007324219,
+        331.82000732421875
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 25,
+      "end": 37,
+      "matrix": null
+    },
+    {
+      "text": "Due after 30 days ",
+      "bbox": [
+        442.8699951171875,
+        321.7850036621094,
+        519.802001953125,
+        331.82000732421875
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 37,
+      "end": 55,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Marianne de la Guillaume BPXPO-00536 Due after 30 days ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": null
+  }
+}

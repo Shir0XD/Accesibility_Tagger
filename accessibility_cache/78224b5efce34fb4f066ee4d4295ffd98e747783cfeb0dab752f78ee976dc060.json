@@ -1,0 +1,70 @@
+{
+  "tag_type": "P",
+  "content": "25 Venlafaxine Hydrochloride BPXPN-00012",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "25 Venlafaxine Hydrochloride BPXPN-00012"
+  },
+  "bbox": [
+    94.46399688720703,
+    400.2650146484375,
+    268.4720153808594,
+    417.2300109863281
+  ],
+  "spans": [
+    {
+      "text": "25 ",
+      "bbox": [
+        94.46399688720703,
+        403.7450256347656,
+        107.4020004272461,
+        413.780029296875
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Venlafaxine Hydrochloride ",
+      "bbox": [
+        155.89999389648438,
+        400.2650146484375,
+        268.4720153808594,
+        410.3000183105469
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 29,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00012 ",
+      "bbox": [
+        155.89999389648438,
+        410.5400085449219,
+        198.8780059814453,
+        417.2300109863281
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 29,
+      "end": 41,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "25 Venlafaxine Hydrochloride BPXPN-00012 ",
+    "average_font_size": 8.0,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

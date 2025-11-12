@@ -1,0 +1,4559 @@
+{
+  "document": {
+    "version": "1.0",
+    "created": "2025-11-12T11:24:35.577443",
+    "structure_tree": {
+      "type": "Document",
+      "content": "",
+      "page": null,
+      "bbox": null,
+      "spans": [],
+      "metadata": {
+        "node_type": "document",
+        "role": "Document"
+      },
+      "children": [
+        {
+          "type": "Sect",
+          "content": "Page 1",
+          "page": 1,
+          "bbox": null,
+          "spans": [],
+          "metadata": {
+            "node_type": "page",
+            "role": "Sect",
+            "page_number": 1
+          },
+          "children": [
+            {
+              "type": "H1",
+              "content": "16.12.2021 Invoice No. 1213",
+              "page": 1,
+              "bbox": [
+                36.0,
+                91.26622009277344,
+                515.8448486328125,
+                115.75997924804688
+              ],
+              "spans": [
+                {
+                  "text": "16.12.2021 ",
+                  "bbox": [
+                    36.0,
+                    95.68997955322266,
+                    131.1439971923828,
+                    115.75997924804688
+                  ],
+                  "font": "ArialMT",
+                  "size": 18.0,
+                  "color": 0,
+                  "start": 0,
+                  "end": 11,
+                  "matrix": null
+                },
+                {
+                  "text": " ",
+                  "bbox": [
+                    138.74000549316406,
+                    91.26622009277344,
+                    144.84487915039062,
+                    115.75161743164062
+                  ],
+                  "font": "Arial-BoldMT",
+                  "size": 21.959999084472656,
+                  "color": 12528398,
+                  "start": 11,
+                  "end": 12,
+                  "matrix": null
+                },
+                {
+                  "text": "Invoice No. 1213 ",
+                  "bbox": [
+                    337.2699890136719,
+                    91.26622009277344,
+                    515.8448486328125,
+                    115.75161743164062
+                  ],
+                  "font": "Arial-BoldMT",
+                  "size": 21.959999084472656,
+                  "color": 12528398,
+                  "start": 12,
+                  "end": 29,
+                  "matrix": null
+                }
+              ],
+              "metadata": {
+                "node_type": "heading1",
+                "original_text": "16.12.2021  Invoice No. 1213 ",
+                "average_font_size": 20.639999389648438,
+                "max_font_size": 21.959999084472656,
+                "min_font_size": 18.0,
+                "level": 1
+              },
+              "attributes": {
+                "lang": "en",
+                "actualText": "16.12.2021 Invoice No. 1213",
+                "title": "16.12.2021 Invoice No. 1213"
+              },
+              "children": [
+                {
+                  "type": "P",
+                  "content": "To La Galerie 4 Rue Courtois Lille, Nord, 59000",
+                  "page": 1,
+                  "bbox": [
+                    36.0,
+                    138.606201171875,
+                    109.08200073242188,
+                    182.86997985839844
+                  ],
+                  "spans": [
+                    {
+                      "text": "To ",
+                      "bbox": [
+                        36.0,
+                        138.606201171875,
+                        51.008880615234375,
+                        149.7115936279297
+                      ],
+                      "font": "Arial-BoldMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "La Galerie ",
+                      "bbox": [
+                        36.0,
+                        150.0349884033203,
+                        80.0459976196289,
+                        160.0699920654297
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.0,
+                      "color": 12528398,
+                      "start": 3,
+                      "end": 14,
+                      "matrix": null
+                    },
+                    {
+                      "text": "4 Rue Courtois ",
+                      "bbox": [
+                        36.0,
+                        161.4350128173828,
+                        98.5260009765625,
+                        171.4700164794922
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.0,
+                      "color": 12528398,
+                      "start": 14,
+                      "end": 29,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Lille, Nord, 59000 ",
+                      "bbox": [
+                        36.0,
+                        172.83497619628906,
+                        109.08200073242188,
+                        182.86997985839844
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.0,
+                      "color": 12528398,
+                      "start": 29,
+                      "end": 48,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "To La Galerie 4 Rue Courtois Lille, Nord, 59000 ",
+                    "average_font_size": 9.240000009536743,
+                    "max_font_size": 9.960000038146973,
+                    "min_font_size": 9.0,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "To La Galerie 4 Rue Courtois Lille, Nord, 59000"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Ship To Same as recipient",
+                  "page": 1,
+                  "bbox": [
+                    36.0,
+                    200.28619384765625,
+                    110.5219955444336,
+                    221.74998474121094
+                  ],
+                  "spans": [
+                    {
+                      "text": "Ship To ",
+                      "bbox": [
+                        36.0,
+                        200.28619384765625,
+                        75.51288604736328,
+                        211.39158630371094
+                      ],
+                      "font": "Arial-BoldMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 8,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Same as recipient ",
+                      "bbox": [
+                        36.0,
+                        211.71498107910156,
+                        110.5219955444336,
+                        221.74998474121094
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.0,
+                      "color": 12528398,
+                      "start": 8,
+                      "end": 26,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Ship To Same as recipient ",
+                    "average_font_size": 9.480000019073486,
+                    "max_font_size": 9.960000038146973,
+                    "min_font_size": 9.0,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Ship To Same as recipient"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Instructions None",
+                  "page": 1,
+                  "bbox": [
+                    36.0,
+                    239.16619873046875,
+                    96.03288269042969,
+                    260.6600341796875
+                  ],
+                  "spans": [
+                    {
+                      "text": "Instructions ",
+                      "bbox": [
+                        36.0,
+                        239.16619873046875,
+                        96.03288269042969,
+                        250.27159118652344
+                      ],
+                      "font": "Arial-BoldMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 13,
+                      "matrix": null
+                    },
+                    {
+                      "text": "None ",
+                      "bbox": [
+                        36.0,
+                        250.62501525878906,
+                        59.981998443603516,
+                        260.6600341796875
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.0,
+                      "color": 12528398,
+                      "start": 13,
+                      "end": 18,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Instructions None ",
+                    "average_font_size": 9.480000019073486,
+                    "max_font_size": 9.960000038146973,
+                    "min_font_size": 9.0,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Instructions None"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "Table",
+                  "content": "",
+                  "page": 1,
+                  "bbox": [
+                    121.58000000000001,
+                    273.529995,
+                    576.1394366666667,
+                    578.70998
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "table",
+                    "table_rows": [
+                      [
+                        {
+                          "text": "Product",
+                          "row": 0,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "Unit Price [EUR]",
+                          "row": 0,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "Total [EUR]",
+                          "row": 0,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Glossostigma\nQty. 3",
+                          "row": 1,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "9.90",
+                          "row": 1,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "29.70",
+                          "row": 1,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Bayberry\nQty. 222",
+                          "row": 2,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "5.44",
+                          "row": 2,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "1,207.68",
+                          "row": 2,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Waxflower\nQty. 34",
+                          "row": 3,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "1.67",
+                          "row": 3,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "56.78",
+                          "row": 3,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Carolina Geranium\nQty. 45",
+                          "row": 4,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "4.17",
+                          "row": 4,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "187.65",
+                          "row": 4,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Smooth Solomon's\nSeal\nQty. 3",
+                          "row": 5,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "4.97",
+                          "row": 5,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "14.91",
+                          "row": 5,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "El Yunque Colorado\nQty. 23",
+                          "row": 6,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "9.97",
+                          "row": 6,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "229.31",
+                          "row": 6,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ]
+                    ],
+                    "has_header": true,
+                    "table_index": 2
+                  },
+                  "children": [
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        121.58000000000001,
+                        273.529995,
+                        576.1394366666667,
+                        578.70998
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 0
+                      },
+                      "children": [
+                        {
+                          "type": "TH",
+                          "content": "Product",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Product"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TH",
+                          "content": "Unit Price [EUR]",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Unit Price [EUR]"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TH",
+                          "content": "Total [EUR]",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Total [EUR]"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        121.58000000000001,
+                        273.529995,
+                        576.1394366666667,
+                        578.70998
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 1
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Glossostigma\nQty. 3",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Glossostigma\nQty. 3"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "Glossostigma",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 1,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Glossostigma"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Qty. 3",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 1,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Qty. 3"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "9.90",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "9.90"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "29.70",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "29.70"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        121.58000000000001,
+                        273.529995,
+                        576.1394366666667,
+                        578.70998
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 2
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Bayberry\nQty. 222",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 2,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Bayberry\nQty. 222"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "Bayberry",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 2,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Bayberry"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Qty. 222",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 2,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Qty. 222"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "5.44",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 2,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "5.44"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "1,207.68",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 2,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "1,207.68"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        121.58000000000001,
+                        273.529995,
+                        576.1394366666667,
+                        578.70998
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 3
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Waxflower\nQty. 34",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 3,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Waxflower\nQty. 34"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "Waxflower",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 3,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Waxflower"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Qty. 34",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 3,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Qty. 34"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "1.67",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 3,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "1.67"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "56.78",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 3,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "56.78"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        121.58000000000001,
+                        273.529995,
+                        576.1394366666667,
+                        578.70998
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 4
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Carolina Geranium\nQty. 45",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 4,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Carolina Geranium\nQty. 45"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "Carolina Geranium",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 4,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Carolina Geranium"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Qty. 45",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 4,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Qty. 45"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "4.17",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 4,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "4.17"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "187.65",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 4,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "187.65"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        121.58000000000001,
+                        273.529995,
+                        576.1394366666667,
+                        578.70998
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 5
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Smooth Solomon's\nSeal\nQty. 3",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 5,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Smooth Solomon's\nSeal\nQty. 3"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "Smooth Solomon's",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 5,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Smooth Solomon's"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Seal",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 5,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Seal"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Qty. 3",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 5,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Qty. 3"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "4.97",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 5,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "4.97"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "14.91",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 5,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "14.91"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 1,
+                      "bbox": [
+                        121.58000000000001,
+                        273.529995,
+                        576.1394366666667,
+                        578.70998
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 6
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "El Yunque Colorado\nQty. 23",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 6,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "El Yunque Colorado\nQty. 23"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "El Yunque Colorado",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 6,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "El Yunque Colorado"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Qty. 23",
+                              "page": 1,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 6,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Qty. 23"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "9.97",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 6,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "9.97"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "229.31",
+                          "page": 1,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 6,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "229.31"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "P",
+                  "content": "Product Unit Price [EUR] Total [EUR]",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    280.0987854003906,
+                    556.6090698242188,
+                    292.40838623046875
+                  ],
+                  "spans": [
+                    {
+                      "text": "Product ",
+                      "bbox": [
+                        127.58000183105469,
+                        280.0987854003906,
+                        168.56912231445312,
+                        292.40838623046875
+                      ],
+                      "font": "ArialMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 8,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Unit Price [EUR] ",
+                      "bbox": [
+                        397.6300048828125,
+                        280.0987854003906,
+                        480.7691345214844,
+                        292.40838623046875
+                      ],
+                      "font": "ArialMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 8,
+                      "end": 25,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Total [EUR] ",
+                      "bbox": [
+                        496.6600036621094,
+                        280.0987854003906,
+                        556.6090698242188,
+                        292.40838623046875
+                      ],
+                      "font": "ArialMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 25,
+                      "end": 37,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Product Unit Price [EUR] Total [EUR] ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Product Unit Price [EUR] Total [EUR]"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Glossostigma",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    307.1300048828125,
+                    189.47503662109375,
+                    318.1700134277344
+                  ],
+                  "spans": [
+                    {
+                      "text": "Glossostigma ",
+                      "bbox": [
+                        127.58000183105469,
+                        307.1300048828125,
+                        189.47503662109375,
+                        318.1700134277344
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 13,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Glossostigma ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Glossostigma"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "29.70",
+                  "page": 1,
+                  "bbox": [
+                    544.9000244140625,
+                    311.0899963378906,
+                    577.6293334960938,
+                    335.57000732421875
+                  ],
+                  "spans": [
+                    {
+                      "text": "   ",
+                      "bbox": [
+                        570.0999755859375,
+                        311.0899963378906,
+                        577.6293334960938,
+                        322.1300048828125
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "29.70 ",
+                      "bbox": [
+                        544.9000244140625,
+                        324.5299987792969,
+                        572.56640625,
+                        335.57000732421875
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 3,
+                      "end": 9,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        572.5,
+                        323.79620361328125,
+                        575.2688598632812,
+                        334.901611328125
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 9,
+                      "end": 10,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "   29.70  ",
+                    "average_font_size": 10.679999987284342,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "29.70"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Qty. 3 9.90",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    323.79620361328125,
+                    489.8288879394531,
+                    335.7416076660156
+                  ],
+                  "spans": [
+                    {
+                      "text": "Qty. 3 ",
+                      "bbox": [
+                        127.58000183105469,
+                        324.6361999511719,
+                        156.98887634277344,
+                        335.7416076660156
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 7,
+                      "matrix": null
+                    },
+                    {
+                      "text": "         9.90 ",
+                      "bbox": [
+                        442.6300048828125,
+                        324.5299987792969,
+                        487.1358337402344,
+                        335.57000732421875
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 7,
+                      "end": 21,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        487.05999755859375,
+                        323.79620361328125,
+                        489.8288879394531,
+                        334.901611328125
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 21,
+                      "end": 22,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Qty. 3          9.90  ",
+                    "average_font_size": 10.320000012715658,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Qty. 3 9.90"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Bayberry",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    350.45001220703125,
+                    170.15504455566406,
+                    361.4900207519531
+                  ],
+                  "spans": [
+                    {
+                      "text": "Bayberry ",
+                      "bbox": [
+                        127.58000183105469,
+                        350.45001220703125,
+                        170.15504455566406,
+                        361.4900207519531
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 9,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Bayberry ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Bayberry"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "1,207.68",
+                  "page": 1,
+                  "bbox": [
+                    530.97998046875,
+                    354.5299987792969,
+                    577.6293334960938,
+                    379.010009765625
+                  ],
+                  "spans": [
+                    {
+                      "text": "   ",
+                      "bbox": [
+                        570.0999755859375,
+                        354.5299987792969,
+                        577.6293334960938,
+                        365.57000732421875
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "1,207.68 ",
+                      "bbox": [
+                        530.97998046875,
+                        367.9700012207031,
+                        572.5458374023438,
+                        379.010009765625
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 3,
+                      "end": 12,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        572.5,
+                        367.2362060546875,
+                        575.2688598632812,
+                        378.34161376953125
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 12,
+                      "end": 13,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "   1,207.68  ",
+                    "average_font_size": 10.679999987284342,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "1,207.68"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Qty. 222 5.44",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    367.2362060546875,
+                    489.8288879394531,
+                    379.1816101074219
+                  ],
+                  "spans": [
+                    {
+                      "text": "Qty. 222 ",
+                      "bbox": [
+                        127.58000183105469,
+                        368.0762023925781,
+                        168.1488800048828,
+                        379.1816101074219
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 9,
+                      "matrix": null
+                    },
+                    {
+                      "text": "         5.44 ",
+                      "bbox": [
+                        442.6300048828125,
+                        367.9700012207031,
+                        487.1358337402344,
+                        379.010009765625
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 9,
+                      "end": 23,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        487.05999755859375,
+                        367.2362060546875,
+                        489.8288879394531,
+                        378.34161376953125
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 23,
+                      "end": 24,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Qty. 222          5.44  ",
+                    "average_font_size": 10.320000012715658,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Qty. 222 5.44"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Waxflower",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    393.8900146484375,
+                    178.7950439453125,
+                    404.9300231933594
+                  ],
+                  "spans": [
+                    {
+                      "text": "Waxflower ",
+                      "bbox": [
+                        127.58000183105469,
+                        393.8900146484375,
+                        178.7950439453125,
+                        404.9300231933594
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 10,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Waxflower ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Waxflower"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "56.78",
+                  "page": 1,
+                  "bbox": [
+                    544.9000244140625,
+                    397.9700012207031,
+                    577.6293334960938,
+                    422.45001220703125
+                  ],
+                  "spans": [
+                    {
+                      "text": "   ",
+                      "bbox": [
+                        570.0999755859375,
+                        397.9700012207031,
+                        577.6293334960938,
+                        409.010009765625
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "56.78 ",
+                      "bbox": [
+                        544.9000244140625,
+                        411.4100036621094,
+                        572.56640625,
+                        422.45001220703125
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 3,
+                      "end": 9,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        572.5,
+                        410.67620849609375,
+                        575.2688598632812,
+                        421.7816162109375
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 9,
+                      "end": 10,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "   56.78  ",
+                    "average_font_size": 10.679999987284342,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "56.78"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Qty. 34 1.67",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    410.67620849609375,
+                    489.8288879394531,
+                    422.6216125488281
+                  ],
+                  "spans": [
+                    {
+                      "text": "Qty. 34 ",
+                      "bbox": [
+                        127.58000183105469,
+                        411.5162048339844,
+                        162.62887573242188,
+                        422.6216125488281
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 8,
+                      "matrix": null
+                    },
+                    {
+                      "text": "         1.67 ",
+                      "bbox": [
+                        442.6300048828125,
+                        411.4100036621094,
+                        487.1358337402344,
+                        422.45001220703125
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 8,
+                      "end": 22,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        487.05999755859375,
+                        410.67620849609375,
+                        489.8288879394531,
+                        421.7816162109375
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 22,
+                      "end": 23,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Qty. 34          1.67  ",
+                    "average_font_size": 10.320000012715658,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Qty. 34 1.67"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Carolina Geranium",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    437.3500061035156,
+                    213.8650360107422,
+                    448.3900146484375
+                  ],
+                  "spans": [
+                    {
+                      "text": "Carolina Geranium ",
+                      "bbox": [
+                        127.58000183105469,
+                        437.3500061035156,
+                        213.8650360107422,
+                        448.3900146484375
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 18,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Carolina Geranium ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Carolina Geranium"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "187.65",
+                  "page": 1,
+                  "bbox": [
+                    539.3800048828125,
+                    441.42999267578125,
+                    577.6293334960938,
+                    465.9100036621094
+                  ],
+                  "spans": [
+                    {
+                      "text": "   ",
+                      "bbox": [
+                        570.0999755859375,
+                        441.42999267578125,
+                        577.6293334960938,
+                        452.4700012207031
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "187.65 ",
+                      "bbox": [
+                        539.3800048828125,
+                        454.8699951171875,
+                        572.56640625,
+                        465.9100036621094
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 3,
+                      "end": 10,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        572.5,
+                        454.1361999511719,
+                        575.2688598632812,
+                        465.2416076660156
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 10,
+                      "end": 11,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "   187.65  ",
+                    "average_font_size": 10.679999987284342,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "187.65"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Qty. 45 4.17",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    454.1361999511719,
+                    489.8288879394531,
+                    466.08160400390625
+                  ],
+                  "spans": [
+                    {
+                      "text": "Qty. 45 ",
+                      "bbox": [
+                        127.58000183105469,
+                        454.9761962890625,
+                        162.62887573242188,
+                        466.08160400390625
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 8,
+                      "matrix": null
+                    },
+                    {
+                      "text": "         4.17 ",
+                      "bbox": [
+                        442.6300048828125,
+                        454.8699951171875,
+                        487.1358337402344,
+                        465.9100036621094
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 8,
+                      "end": 22,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        487.05999755859375,
+                        454.1361999511719,
+                        489.8288879394531,
+                        465.2416076660156
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 22,
+                      "end": 23,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Qty. 45          4.17  ",
+                    "average_font_size": 10.320000012715658,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Qty. 45 4.17"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Smooth Solomon's",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    480.7900085449219,
+                    216.26504516601562,
+                    491.83001708984375
+                  ],
+                  "spans": [
+                    {
+                      "text": "Smooth Solomon's  ",
+                      "bbox": [
+                        127.58000183105469,
+                        480.7900085449219,
+                        216.26504516601562,
+                        491.83001708984375
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 18,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Smooth Solomon's  ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Smooth Solomon's"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Seal",
+                  "page": 1,
+                  "bbox": [
+                    121.81999969482422,
+                    500.2300109863281,
+                    142.67503356933594,
+                    511.27001953125
+                  ],
+                  "spans": [
+                    {
+                      "text": "Seal ",
+                      "bbox": [
+                        121.81999969482422,
+                        500.2300109863281,
+                        142.67503356933594,
+                        511.27001953125
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 5,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Seal ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Seal"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "14.91",
+                  "page": 1,
+                  "bbox": [
+                    544.9000244140625,
+                    504.3099670410156,
+                    577.6293334960938,
+                    528.7900390625
+                  ],
+                  "spans": [
+                    {
+                      "text": "   ",
+                      "bbox": [
+                        570.0999755859375,
+                        504.3099670410156,
+                        577.6293334960938,
+                        515.3499755859375
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "14.91 ",
+                      "bbox": [
+                        544.9000244140625,
+                        517.75,
+                        572.56640625,
+                        528.7900390625
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 3,
+                      "end": 9,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        572.5,
+                        517.0162353515625,
+                        575.2688598632812,
+                        528.1216430664062
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 9,
+                      "end": 10,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "   14.91  ",
+                    "average_font_size": 10.679999987284342,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "14.91"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Qty. 3 4.97",
+                  "page": 1,
+                  "bbox": [
+                    121.81999969482422,
+                    517.0162353515625,
+                    489.8288879394531,
+                    528.9616088867188
+                  ],
+                  "spans": [
+                    {
+                      "text": "Qty. 3 ",
+                      "bbox": [
+                        121.81999969482422,
+                        517.856201171875,
+                        151.2288818359375,
+                        528.9616088867188
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 7,
+                      "matrix": null
+                    },
+                    {
+                      "text": "         4.97 ",
+                      "bbox": [
+                        442.6300048828125,
+                        517.75,
+                        487.1358337402344,
+                        528.7900390625
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 7,
+                      "end": 21,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        487.05999755859375,
+                        517.0162353515625,
+                        489.8288879394531,
+                        528.1216430664062
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 21,
+                      "end": 22,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Qty. 3          4.97  ",
+                    "average_font_size": 10.320000012715658,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Qty. 3 4.97"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "El Yunque Colorado",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    543.6699829101562,
+                    217.5850372314453,
+                    554.7100219726562
+                  ],
+                  "spans": [
+                    {
+                      "text": "El Yunque Colorado ",
+                      "bbox": [
+                        127.58000183105469,
+                        543.6699829101562,
+                        217.5850372314453,
+                        554.7100219726562
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 19,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "El Yunque Colorado ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "El Yunque Colorado"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "229.31",
+                  "page": 1,
+                  "bbox": [
+                    539.3800048828125,
+                    547.75,
+                    577.6293334960938,
+                    572.22998046875
+                  ],
+                  "spans": [
+                    {
+                      "text": "   ",
+                      "bbox": [
+                        570.0999755859375,
+                        547.75,
+                        577.6293334960938,
+                        558.7900390625
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "229.31 ",
+                      "bbox": [
+                        539.3800048828125,
+                        561.18994140625,
+                        572.56640625,
+                        572.22998046875
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 3,
+                      "end": 10,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        572.5,
+                        560.4561767578125,
+                        575.2688598632812,
+                        571.5615844726562
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 10,
+                      "end": 11,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "   229.31  ",
+                    "average_font_size": 10.679999987284342,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "229.31"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Qty. 23 9.97",
+                  "page": 1,
+                  "bbox": [
+                    127.58000183105469,
+                    560.4561767578125,
+                    489.8288879394531,
+                    572.401611328125
+                  ],
+                  "spans": [
+                    {
+                      "text": "Qty. 23 ",
+                      "bbox": [
+                        127.58000183105469,
+                        561.2962036132812,
+                        162.62887573242188,
+                        572.401611328125
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 8,
+                      "matrix": null
+                    },
+                    {
+                      "text": "         9.97 ",
+                      "bbox": [
+                        442.6300048828125,
+                        561.18994140625,
+                        487.1358337402344,
+                        572.22998046875
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 8,
+                      "end": 22,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        487.05999755859375,
+                        560.4561767578125,
+                        489.8288879394531,
+                        571.5615844726562
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 22,
+                      "end": 23,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Qty. 23          9.97  ",
+                    "average_font_size": 10.320000012715658,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Qty. 23 9.97"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "H1",
+              "content": "Zencorporations",
+              "page": 1,
+              "bbox": [
+                37.439998626708984,
+                582.2200317382812,
+                184.4239959716797,
+                602.2900390625
+              ],
+              "spans": [
+                {
+                  "text": "Zencorporations ",
+                  "bbox": [
+                    37.439998626708984,
+                    582.2200317382812,
+                    184.4239959716797,
+                    602.2900390625
+                  ],
+                  "font": "Arial-BoldMT",
+                  "size": 18.0,
+                  "color": 15681059,
+                  "start": 0,
+                  "end": 16,
+                  "matrix": null
+                }
+              ],
+              "metadata": {
+                "node_type": "heading1",
+                "original_text": "Zencorporations ",
+                "average_font_size": 18.0,
+                "max_font_size": 18.0,
+                "min_font_size": 18.0,
+                "level": 1
+              },
+              "attributes": {
+                "lang": "en",
+                "actualText": "Zencorporations",
+                "title": "Zencorporations"
+              },
+              "children": [
+                {
+                  "type": "Figure",
+                  "content": "",
+                  "page": 1,
+                  "bbox": [
+                    481.5,
+                    628.2020263671875,
+                    573.5,
+                    720.2020263671875
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "figure",
+                    "xref": 13
+                  },
+                  "attributes": {
+                    "alt": "Figure",
+                    "lang": "en",
+                    "actualText": "Figure"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Thomas-Mann-Strasse 38 Bonn, 53111",
+                  "page": 1,
+                  "bbox": [
+                    182.3000030517578,
+                    646.4061889648438,
+                    300.6589050292969,
+                    691.9515991210938
+                  ],
+                  "spans": [
+                    {
+                      "text": " ",
+                      "bbox": [
+                        182.3000030517578,
+                        646.4061889648438,
+                        185.06887817382812,
+                        657.5115966796875
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 12528398,
+                      "start": 0,
+                      "end": 1,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Thomas-Mann-Strasse 38 ",
+                      "bbox": [
+                        182.3000030517578,
+                        657.9262084960938,
+                        300.6589050292969,
+                        669.0316162109375
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 0,
+                      "start": 1,
+                      "end": 24,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Bonn, 53111 ",
+                      "bbox": [
+                        182.3000030517578,
+                        669.326171875,
+                        241.85887145996094,
+                        680.4315795898438
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 0,
+                      "start": 24,
+                      "end": 36,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        182.3000030517578,
+                        680.84619140625,
+                        185.06887817382812,
+                        691.9515991210938
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 12528398,
+                      "start": 36,
+                      "end": 37,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": " Thomas-Mann-Strasse 38 Bonn, 53111  ",
+                    "average_font_size": 9.960000038146973,
+                    "max_font_size": 9.960000038146973,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Thomas-Mann-Strasse 38 Bonn, 53111"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Tel + 49 228 698629 Fax + 49 228 698629",
+                  "page": 1,
+                  "bbox": [
+                    42.84000015258789,
+                    656.7623291015625,
+                    141.1488800048828,
+                    683.3115844726562
+                  ],
+                  "spans": [
+                    {
+                      "text": "Tel",
+                      "bbox": [
+                        42.84000015258789,
+                        658.2861938476562,
+                        57.25212097167969,
+                        669.3916015625
+                      ],
+                      "font": "Arial-BoldMT",
+                      "size": 9.960000038146973,
+                      "color": 12528398,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": " + 49 ",
+                      "bbox": [
+                        57.2400016784668,
+                        658.2861938476562,
+                        82.43988037109375,
+                        669.3916015625
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 0,
+                      "start": 3,
+                      "end": 9,
+                      "matrix": null
+                    },
+                    {
+                      "text": "228 698629",
+                      "bbox": [
+                        82.46399688720703,
+                        656.7623291015625,
+                        138.33180236816406,
+                        669.8198852539062
+                      ],
+                      "font": "MicrosoftYaHei",
+                      "size": 9.960000038146973,
+                      "color": 2435636,
+                      "start": 9,
+                      "end": 19,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        138.3800048828125,
+                        658.2861938476562,
+                        141.1488800048828,
+                        669.3916015625
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 12528398,
+                      "start": 19,
+                      "end": 20,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Fax",
+                      "bbox": [
+                        42.84000015258789,
+                        672.2061767578125,
+                        60.02100372314453,
+                        683.3115844726562
+                      ],
+                      "font": "Arial-BoldMT",
+                      "size": 9.960000038146973,
+                      "color": 12528398,
+                      "start": 20,
+                      "end": 23,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        60.0,
+                        672.2061767578125,
+                        62.76887893676758,
+                        683.3115844726562
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 12528398,
+                      "start": 23,
+                      "end": 24,
+                      "matrix": null
+                    },
+                    {
+                      "text": "+ 49 228 698629",
+                      "bbox": [
+                        62.784000396728516,
+                        672.2061767578125,
+                        138.1015167236328,
+                        683.3115844726562
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 0,
+                      "start": 24,
+                      "end": 39,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        138.25999450683594,
+                        672.2061767578125,
+                        141.02886962890625,
+                        683.3115844726562
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 12528398,
+                      "start": 39,
+                      "end": 40,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Tel + 49 228 698629 Fax + 49 228 698629 ",
+                    "average_font_size": 9.960000038146973,
+                    "max_font_size": 9.960000038146973,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Tel + 49 228 698629 Fax + 49 228 698629"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "zencorporations.de contact@zencorporations.de",
+                  "page": 1,
+                  "bbox": [
+                    321.8900146484375,
+                    657.9262084960938,
+                    452.118896484375,
+                    680.4315795898438
+                  ],
+                  "spans": [
+                    {
+                      "text": "zencorporations.de ",
+                      "bbox": [
+                        321.8900146484375,
+                        657.9262084960938,
+                        409.7588806152344,
+                        669.0316162109375
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 0,
+                      "start": 0,
+                      "end": 19,
+                      "matrix": null
+                    },
+                    {
+                      "text": "contact@zencorporations.de ",
+                      "bbox": [
+                        321.8900146484375,
+                        669.326171875,
+                        452.118896484375,
+                        680.4315795898438
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 0,
+                      "start": 19,
+                      "end": 46,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "zencorporations.de contact@zencorporations.de ",
+                    "average_font_size": 9.960000038146973,
+                    "max_font_size": 9.960000038146973,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "zencorporations.de contact@zencorporations.de"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Sect",
+          "content": "Page 2",
+          "page": 2,
+          "bbox": null,
+          "spans": [],
+          "metadata": {
+            "node_type": "page",
+            "role": "Sect",
+            "page_number": 2
+          },
+          "children": [
+            {
+              "type": "H1",
+              "content": "16.12.2021 Invoice No. 1213",
+              "page": 2,
+              "bbox": [
+                36.0,
+                54.76621627807617,
+                339.1748962402344,
+                79.25997924804688
+              ],
+              "spans": [
+                {
+                  "text": "16.12.2021 ",
+                  "bbox": [
+                    36.0,
+                    59.189979553222656,
+                    131.1439971923828,
+                    79.25997924804688
+                  ],
+                  "font": "ArialMT",
+                  "size": 18.0,
+                  "color": 0,
+                  "start": 0,
+                  "end": 11,
+                  "matrix": null
+                },
+                {
+                  "text": "Invoice No. 1213 ",
+                  "bbox": [
+                    160.5800018310547,
+                    54.76621627807617,
+                    339.1748962402344,
+                    79.25161743164062
+                  ],
+                  "font": "Arial-BoldMT",
+                  "size": 21.959999084472656,
+                  "color": 12528398,
+                  "start": 11,
+                  "end": 28,
+                  "matrix": null
+                }
+              ],
+              "metadata": {
+                "node_type": "heading1",
+                "original_text": "16.12.2021 Invoice No. 1213 ",
+                "average_font_size": 19.979999542236328,
+                "max_font_size": 21.959999084472656,
+                "min_font_size": 18.0,
+                "level": 1
+              },
+              "attributes": {
+                "lang": "en",
+                "actualText": "16.12.2021 Invoice No. 1213",
+                "title": "16.12.2021 Invoice No. 1213"
+              },
+              "children": [
+                {
+                  "type": "Table",
+                  "content": "",
+                  "page": 2,
+                  "bbox": [
+                    121.58000000000001,
+                    116.53999999999996,
+                    576.087491,
+                    367.73
+                  ],
+                  "spans": [],
+                  "metadata": {
+                    "node_type": "table",
+                    "table_rows": [
+                      [
+                        {
+                          "text": "Queen Anne's Lace\nQty. 32",
+                          "row": 0,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "6.05",
+                          "row": 0,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "193.60",
+                          "row": 0,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Alaskan Douglasia\nQty. 122",
+                          "row": 1,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "4.36",
+                          "row": 1,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "531.92",
+                          "row": 1,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Deer Sedge\nQty. 23",
+                          "row": 2,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "3.82",
+                          "row": 2,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "87.86",
+                          "row": 2,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "Indian Tobacco\nQty. 2",
+                          "row": 3,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "7.25",
+                          "row": 3,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "14.50",
+                          "row": 3,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "",
+                          "row": 4,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "Subtotal",
+                          "row": 4,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "2553.91",
+                          "row": 4,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "",
+                          "row": 5,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "Sales Tax",
+                          "row": 5,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "255.39",
+                          "row": 5,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ],
+                      [
+                        {
+                          "text": "",
+                          "row": 6,
+                          "col": 0,
+                          "bbox": null
+                        },
+                        {
+                          "text": "Total Due",
+                          "row": 6,
+                          "col": 1,
+                          "bbox": null
+                        },
+                        {
+                          "text": "2809.30",
+                          "row": 6,
+                          "col": 2,
+                          "bbox": null
+                        }
+                      ]
+                    ],
+                    "has_header": true,
+                    "table_index": 0
+                  },
+                  "children": [
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 2,
+                      "bbox": [
+                        121.58000000000001,
+                        116.53999999999996,
+                        576.087491,
+                        367.73
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 0
+                      },
+                      "children": [
+                        {
+                          "type": "TH",
+                          "content": "Queen Anne's Lace\nQty. 32",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Queen Anne's Lace\nQty. 32"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "Queen Anne's Lace",
+                              "page": 2,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 0,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Queen Anne's Lace"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Qty. 32",
+                              "page": 2,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 0,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Qty. 32"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TH",
+                          "content": "6.05",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "6.05"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TH",
+                          "content": "193.60",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 0,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "193.60"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 2,
+                      "bbox": [
+                        121.58000000000001,
+                        116.53999999999996,
+                        576.087491,
+                        367.73
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 1
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Alaskan Douglasia\nQty. 122",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Alaskan Douglasia\nQty. 122"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "Alaskan Douglasia",
+                              "page": 2,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 1,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Alaskan Douglasia"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Qty. 122",
+                              "page": 2,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 1,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Qty. 122"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "4.36",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "4.36"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "531.92",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 1,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "531.92"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 2,
+                      "bbox": [
+                        121.58000000000001,
+                        116.53999999999996,
+                        576.087491,
+                        367.73
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 2
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Deer Sedge\nQty. 23",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 2,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Deer Sedge\nQty. 23"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "Deer Sedge",
+                              "page": 2,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 2,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Deer Sedge"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Qty. 23",
+                              "page": 2,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 2,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Qty. 23"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "3.82",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 2,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "3.82"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "87.86",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 2,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "87.86"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 2,
+                      "bbox": [
+                        121.58000000000001,
+                        116.53999999999996,
+                        576.087491,
+                        367.73
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 3
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "Indian Tobacco\nQty. 2",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 3,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Indian Tobacco\nQty. 2"
+                          },
+                          "children": [
+                            {
+                              "type": "P",
+                              "content": "Indian Tobacco",
+                              "page": 2,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 3,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Indian Tobacco"
+                              },
+                              "children": []
+                            },
+                            {
+                              "type": "P",
+                              "content": "Qty. 2",
+                              "page": 2,
+                              "bbox": null,
+                              "spans": [],
+                              "metadata": {
+                                "row_index": 3,
+                                "col_index": 0
+                              },
+                              "attributes": {
+                                "lang": "en",
+                                "actualText": "Qty. 2"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TD",
+                          "content": "7.25",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 3,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "7.25"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "14.50",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 3,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "14.50"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 2,
+                      "bbox": [
+                        121.58000000000001,
+                        116.53999999999996,
+                        576.087491,
+                        367.73
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 4
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 4,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": ""
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "Subtotal",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 4,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Subtotal"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "2553.91",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 4,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "2553.91"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 2,
+                      "bbox": [
+                        121.58000000000001,
+                        116.53999999999996,
+                        576.087491,
+                        367.73
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 5
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 5,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": ""
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "Sales Tax",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 5,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Sales Tax"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "255.39",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 5,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "255.39"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "TR",
+                      "content": "",
+                      "page": 2,
+                      "bbox": [
+                        121.58000000000001,
+                        116.53999999999996,
+                        576.087491,
+                        367.73
+                      ],
+                      "spans": [],
+                      "metadata": {
+                        "row_index": 6
+                      },
+                      "children": [
+                        {
+                          "type": "TD",
+                          "content": "",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 6,
+                            "col_index": 0
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": ""
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "Total Due",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 6,
+                            "col_index": 1
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "Total Due"
+                          },
+                          "children": []
+                        },
+                        {
+                          "type": "TD",
+                          "content": "2809.30",
+                          "page": 2,
+                          "bbox": null,
+                          "spans": [],
+                          "metadata": {
+                            "row_index": 6,
+                            "col_index": 2
+                          },
+                          "attributes": {
+                            "lang": "en",
+                            "actualText": "2809.30"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "P",
+                  "content": "Queen Anne's Lace",
+                  "page": 2,
+                  "bbox": [
+                    127.58000183105469,
+                    124.93997192382812,
+                    215.18504333496094,
+                    135.97996520996094
+                  ],
+                  "spans": [
+                    {
+                      "text": "Queen Anne's Lace ",
+                      "bbox": [
+                        127.58000183105469,
+                        124.93997192382812,
+                        215.18504333496094,
+                        135.97996520996094
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 18,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Queen Anne's Lace ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Queen Anne's Lace"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "193.60",
+                  "page": 2,
+                  "bbox": [
+                    539.3800048828125,
+                    129.01998901367188,
+                    577.6293334960938,
+                    153.49998474121094
+                  ],
+                  "spans": [
+                    {
+                      "text": "   ",
+                      "bbox": [
+                        570.0999755859375,
+                        129.01998901367188,
+                        577.6293334960938,
+                        140.0599822998047
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "193.60 ",
+                      "bbox": [
+                        539.3800048828125,
+                        142.45999145507812,
+                        572.56640625,
+                        153.49998474121094
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 3,
+                      "end": 10,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        572.5,
+                        141.7261962890625,
+                        575.2688598632812,
+                        152.8315887451172
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 10,
+                      "end": 11,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "   193.60  ",
+                    "average_font_size": 10.679999987284342,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "193.60"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Qty. 32 6.05",
+                  "page": 2,
+                  "bbox": [
+                    127.58000183105469,
+                    141.7261962890625,
+                    489.8288879394531,
+                    153.67161560058594
+                  ],
+                  "spans": [
+                    {
+                      "text": "Qty. 32 ",
+                      "bbox": [
+                        127.58000183105469,
+                        142.56622314453125,
+                        162.62887573242188,
+                        153.67161560058594
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 8,
+                      "matrix": null
+                    },
+                    {
+                      "text": "         6.05 ",
+                      "bbox": [
+                        442.6300048828125,
+                        142.45999145507812,
+                        487.1358337402344,
+                        153.49998474121094
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 8,
+                      "end": 22,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        487.05999755859375,
+                        141.7261962890625,
+                        489.8288879394531,
+                        152.8315887451172
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 22,
+                      "end": 23,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Qty. 32          6.05  ",
+                    "average_font_size": 10.320000012715658,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Qty. 32 6.05"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Alaskan Douglasia",
+                  "page": 2,
+                  "bbox": [
+                    127.58000183105469,
+                    168.37997436523438,
+                    210.50503540039062,
+                    179.4199676513672
+                  ],
+                  "spans": [
+                    {
+                      "text": "Alaskan Douglasia ",
+                      "bbox": [
+                        127.58000183105469,
+                        168.37997436523438,
+                        210.50503540039062,
+                        179.4199676513672
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 18,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Alaskan Douglasia ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Alaskan Douglasia"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "531.92",
+                  "page": 2,
+                  "bbox": [
+                    539.3800048828125,
+                    172.45999145507812,
+                    577.6293334960938,
+                    196.9399871826172
+                  ],
+                  "spans": [
+                    {
+                      "text": "   ",
+                      "bbox": [
+                        570.0999755859375,
+                        172.45999145507812,
+                        577.6293334960938,
+                        183.49998474121094
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "531.92 ",
+                      "bbox": [
+                        539.3800048828125,
+                        185.89999389648438,
+                        572.56640625,
+                        196.9399871826172
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 3,
+                      "end": 10,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        572.5,
+                        185.16619873046875,
+                        575.2688598632812,
+                        196.27159118652344
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 10,
+                      "end": 11,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "   531.92  ",
+                    "average_font_size": 10.679999987284342,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "531.92"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Qty. 122 4.36",
+                  "page": 2,
+                  "bbox": [
+                    127.58000183105469,
+                    185.16619873046875,
+                    489.8288879394531,
+                    197.1116180419922
+                  ],
+                  "spans": [
+                    {
+                      "text": "Qty. 122 ",
+                      "bbox": [
+                        127.58000183105469,
+                        186.0062255859375,
+                        168.1488800048828,
+                        197.1116180419922
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 9,
+                      "matrix": null
+                    },
+                    {
+                      "text": "         4.36 ",
+                      "bbox": [
+                        442.6300048828125,
+                        185.89999389648438,
+                        487.1358337402344,
+                        196.9399871826172
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 9,
+                      "end": 23,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        487.05999755859375,
+                        185.16619873046875,
+                        489.8288879394531,
+                        196.27159118652344
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 23,
+                      "end": 24,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Qty. 122          4.36  ",
+                    "average_font_size": 10.320000012715658,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Qty. 122 4.36"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Deer Sedge",
+                  "page": 2,
+                  "bbox": [
+                    127.58000183105469,
+                    211.81997680664062,
+                    181.07504272460938,
+                    222.85997009277344
+                  ],
+                  "spans": [
+                    {
+                      "text": "Deer Sedge ",
+                      "bbox": [
+                        127.58000183105469,
+                        211.81997680664062,
+                        181.07504272460938,
+                        222.85997009277344
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 11,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Deer Sedge ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Deer Sedge"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "87.86",
+                  "page": 2,
+                  "bbox": [
+                    544.9000244140625,
+                    215.89999389648438,
+                    577.6293334960938,
+                    240.37998962402344
+                  ],
+                  "spans": [
+                    {
+                      "text": "   ",
+                      "bbox": [
+                        570.0999755859375,
+                        215.89999389648438,
+                        577.6293334960938,
+                        226.9399871826172
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "87.86  ",
+                      "bbox": [
+                        544.9000244140625,
+                        229.33999633789062,
+                        574.9950561523438,
+                        240.37998962402344
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 3,
+                      "end": 10,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "   87.86  ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "87.86"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Qty. 23 3.82",
+                  "page": 2,
+                  "bbox": [
+                    127.58000183105469,
+                    229.33999633789062,
+                    489.5550231933594,
+                    241.2200164794922
+                  ],
+                  "spans": [
+                    {
+                      "text": "Qty. 23",
+                      "bbox": [
+                        127.58000183105469,
+                        229.44622802734375,
+                        159.7308807373047,
+                        240.55162048339844
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 7,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        159.86000061035156,
+                        230.18002319335938,
+                        162.35504150390625,
+                        241.2200164794922
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 7,
+                      "end": 8,
+                      "matrix": null
+                    },
+                    {
+                      "text": "         3.82  ",
+                      "bbox": [
+                        442.6300048828125,
+                        229.33999633789062,
+                        489.5550231933594,
+                        240.37998962402344
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 8,
+                      "end": 23,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Qty. 23          3.82  ",
+                    "average_font_size": 10.679999987284342,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Qty. 23 3.82"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Indian Tobacco",
+                  "page": 2,
+                  "bbox": [
+                    127.58000183105469,
+                    255.29000854492188,
+                    197.7850341796875,
+                    266.33001708984375
+                  ],
+                  "spans": [
+                    {
+                      "text": "Indian Tobacco ",
+                      "bbox": [
+                        127.58000183105469,
+                        255.29000854492188,
+                        197.7850341796875,
+                        266.33001708984375
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 15,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Indian Tobacco ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Indian Tobacco"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "14.50",
+                  "page": 2,
+                  "bbox": [
+                    544.9000244140625,
+                    259.3700256347656,
+                    577.6293334960938,
+                    283.8500061035156
+                  ],
+                  "spans": [
+                    {
+                      "text": "   ",
+                      "bbox": [
+                        570.0999755859375,
+                        259.3700256347656,
+                        577.6293334960938,
+                        270.4100341796875
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 0,
+                      "end": 3,
+                      "matrix": null
+                    },
+                    {
+                      "text": "14.50  ",
+                      "bbox": [
+                        544.9000244140625,
+                        272.80999755859375,
+                        574.9950561523438,
+                        283.8500061035156
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 3,
+                      "end": 10,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "   14.50  ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "14.50"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Qty. 2 7.25",
+                  "page": 2,
+                  "bbox": [
+                    127.58000183105469,
+                    272.80999755859375,
+                    489.5550231933594,
+                    284.69000244140625
+                  ],
+                  "spans": [
+                    {
+                      "text": "Qty. 2",
+                      "bbox": [
+                        127.58000183105469,
+                        272.91619873046875,
+                        154.2329559326172,
+                        284.0216064453125
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 6,
+                      "matrix": null
+                    },
+                    {
+                      "text": " ",
+                      "bbox": [
+                        154.22000122070312,
+                        273.6499938964844,
+                        156.7150421142578,
+                        284.69000244140625
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 6,
+                      "end": 7,
+                      "matrix": null
+                    },
+                    {
+                      "text": "         7.25  ",
+                      "bbox": [
+                        442.6300048828125,
+                        272.80999755859375,
+                        489.5550231933594,
+                        283.8500061035156
+                      ],
+                      "font": "Calibri",
+                      "size": 11.039999961853027,
+                      "color": 0,
+                      "start": 7,
+                      "end": 22,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Qty. 2          7.25  ",
+                    "average_font_size": 10.679999987284342,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Qty. 2 7.25"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Subtotal 2553.91",
+                  "page": 2,
+                  "bbox": [
+                    385.6300048828125,
+                    296.8988037109375,
+                    573.1690673828125,
+                    309.2084045410156
+                  ],
+                  "spans": [
+                    {
+                      "text": " ",
+                      "bbox": [
+                        385.6300048828125,
+                        296.8988037109375,
+                        388.6991271972656,
+                        309.2084045410156
+                      ],
+                      "font": "ArialMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 1,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Subtotal ",
+                      "bbox": [
+                        444.30999755859375,
+                        296.8988037109375,
+                        487.7291259765625,
+                        309.2084045410156
+                      ],
+                      "font": "ArialMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 1,
+                      "end": 10,
+                      "matrix": null
+                    },
+                    {
+                      "text": "2553.91 ",
+                      "bbox": [
+                        530.3800048828125,
+                        296.8988037109375,
+                        573.1690673828125,
+                        309.2084045410156
+                      ],
+                      "font": "ArialMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 10,
+                      "end": 18,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": " Subtotal 2553.91 ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Subtotal 2553.91"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Sales Tax 255.39",
+                  "page": 2,
+                  "bbox": [
+                    385.6300048828125,
+                    321.9787902832031,
+                    573.1690673828125,
+                    334.28839111328125
+                  ],
+                  "spans": [
+                    {
+                      "text": " ",
+                      "bbox": [
+                        385.6300048828125,
+                        321.9787902832031,
+                        388.6991271972656,
+                        334.28839111328125
+                      ],
+                      "font": "ArialMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 1,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Sales Tax ",
+                      "bbox": [
+                        435.6700134277344,
+                        321.9787902832031,
+                        487.7291259765625,
+                        334.28839111328125
+                      ],
+                      "font": "ArialMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 1,
+                      "end": 11,
+                      "matrix": null
+                    },
+                    {
+                      "text": "255.39 ",
+                      "bbox": [
+                        536.5,
+                        321.9787902832031,
+                        573.1690673828125,
+                        334.28839111328125
+                      ],
+                      "font": "ArialMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 11,
+                      "end": 18,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": " Sales Tax 255.39 ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Sales Tax 255.39"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Total Due 2809.30",
+                  "page": 2,
+                  "bbox": [
+                    385.6300048828125,
+                    348.1387939453125,
+                    573.1690673828125,
+                    360.4483947753906
+                  ],
+                  "spans": [
+                    {
+                      "text": " ",
+                      "bbox": [
+                        385.6300048828125,
+                        348.1387939453125,
+                        388.6991271972656,
+                        360.4483947753906
+                      ],
+                      "font": "Arial-BoldMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 1,
+                      "matrix": null
+                    },
+                    {
+                      "text": "Total Due ",
+                      "bbox": [
+                        434.4700012207031,
+                        348.1387939453125,
+                        487.7291259765625,
+                        360.4483947753906
+                      ],
+                      "font": "Arial-BoldMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 1,
+                      "end": 11,
+                      "matrix": null
+                    },
+                    {
+                      "text": "2809.30 ",
+                      "bbox": [
+                        530.3800048828125,
+                        348.1387939453125,
+                        573.1690673828125,
+                        360.4483947753906
+                      ],
+                      "font": "Arial-BoldMT",
+                      "size": 11.039999961853027,
+                      "color": 4210752,
+                      "start": 11,
+                      "end": 19,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": " Total Due 2809.30 ",
+                    "average_font_size": 11.039999961853027,
+                    "max_font_size": 11.039999961853027,
+                    "min_font_size": 11.039999961853027,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Total Due 2809.30"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Due 30 days after receipt",
+                  "page": 2,
+                  "bbox": [
+                    464.3800048828125,
+                    380.1961975097656,
+                    578.8688354492188,
+                    391.3016052246094
+                  ],
+                  "spans": [
+                    {
+                      "text": "Due 30 days after receipt ",
+                      "bbox": [
+                        464.3800048828125,
+                        380.1961975097656,
+                        578.8688354492188,
+                        391.3016052246094
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.960000038146973,
+                      "color": 12528398,
+                      "start": 0,
+                      "end": 26,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Due 30 days after receipt ",
+                    "average_font_size": 9.960000038146973,
+                    "max_font_size": 9.960000038146973,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Due 30 days after receipt"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "Thank you for your business!",
+                  "page": 2,
+                  "bbox": [
+                    436.0299987792969,
+                    397.59619140625,
+                    578.8688354492188,
+                    408.70159912109375
+                  ],
+                  "spans": [
+                    {
+                      "text": "Thank you for your business! ",
+                      "bbox": [
+                        436.0299987792969,
+                        397.59619140625,
+                        578.8688354492188,
+                        408.70159912109375
+                      ],
+                      "font": "Arial-BoldMT",
+                      "size": 9.960000038146973,
+                      "color": 4210752,
+                      "start": 0,
+                      "end": 29,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "Thank you for your business! ",
+                    "average_font_size": 9.960000038146973,
+                    "max_font_size": 9.960000038146973,
+                    "min_font_size": 9.960000038146973,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "Thank you for your business!"
+                  },
+                  "children": []
+                },
+                {
+                  "type": "P",
+                  "content": "2",
+                  "page": 2,
+                  "bbox": [
+                    54.0,
+                    753.23095703125,
+                    61.6619987487793,
+                    763.2659912109375
+                  ],
+                  "spans": [
+                    {
+                      "text": "2 ",
+                      "bbox": [
+                        54.0,
+                        753.23095703125,
+                        61.6619987487793,
+                        763.2659912109375
+                      ],
+                      "font": "ArialMT",
+                      "size": 9.0,
+                      "color": 0,
+                      "start": 0,
+                      "end": 2,
+                      "matrix": null
+                    }
+                  ],
+                  "metadata": {
+                    "node_type": "paragraph",
+                    "original_text": "2 ",
+                    "average_font_size": 9.0,
+                    "max_font_size": 9.0,
+                    "min_font_size": 9.0,
+                    "level": null
+                  },
+                  "attributes": {
+                    "lang": "en",
+                    "actualText": "2"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "source": {
+    "pdf_path": "Sample PDF/invoice-1-3.pdf",
+    "pdf_hash": "6ac8cdca6646cc3de736f1a61fe4b228"
+  }
+}

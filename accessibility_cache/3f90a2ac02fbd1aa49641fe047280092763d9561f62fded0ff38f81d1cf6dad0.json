@@ -1,0 +1,71 @@
+{
+  "tag_type": "H2",
+  "content": "TOTAL DUE 6610.95",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "TOTAL DUE 6610.95",
+    "title": "TOTAL DUE 6610.95"
+  },
+  "bbox": [
+    59.7599983215332,
+    454.64501953125,
+    549.56201171875,
+    464.6800231933594
+  ],
+  "spans": [
+    {
+      "text": " ",
+      "bbox": [
+        59.7599983215332,
+        454.64501953125,
+        62.26199722290039,
+        464.6800231933594
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 1,
+      "matrix": null
+    },
+    {
+      "text": "TOTAL DUE ",
+      "bbox": [
+        432.30999755859375,
+        454.64501953125,
+        487.1620178222656,
+        464.6800231933594
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 1,
+      "end": 11,
+      "matrix": null
+    },
+    {
+      "text": "6610.95 ",
+      "bbox": [
+        513.0999755859375,
+        454.64501953125,
+        549.56201171875,
+        464.6800231933594
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 11,
+      "end": 19,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "heading2",
+    "original_text": " TOTAL DUE 6610.95 ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": 2
+  }
+}

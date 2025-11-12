@@ -1,0 +1,41 @@
+{
+  "tag_type": "H2",
+  "content": "BPXPN-00052",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "BPXPN-00052",
+    "title": "BPXPN-00052"
+  },
+  "bbox": [
+    155.89999389648438,
+    58.28997039794922,
+    198.8780059814453,
+    64.97997283935547
+  ],
+  "spans": [
+    {
+      "text": "BPXPN-00052 ",
+      "bbox": [
+        155.89999389648438,
+        58.28997039794922,
+        198.8780059814453,
+        64.97997283935547
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 0,
+      "end": 12,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "heading2",
+    "original_text": "BPXPN-00052 ",
+    "average_font_size": 6.0,
+    "max_font_size": 6.0,
+    "min_font_size": 6.0,
+    "level": 2
+  }
+}

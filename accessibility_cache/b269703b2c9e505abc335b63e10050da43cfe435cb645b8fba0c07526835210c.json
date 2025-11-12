@@ -1,0 +1,40 @@
+{
+  "tag_type": "P",
+  "content": "Due 30 days after receipt",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Due 30 days after receipt"
+  },
+  "bbox": [
+    464.3800048828125,
+    380.1961975097656,
+    578.8688354492188,
+    391.3016052246094
+  ],
+  "spans": [
+    {
+      "text": "Due 30 days after receipt ",
+      "bbox": [
+        464.3800048828125,
+        380.1961975097656,
+        578.8688354492188,
+        391.3016052246094
+      ],
+      "font": "ArialMT",
+      "size": 9.960000038146973,
+      "color": 12528398,
+      "start": 0,
+      "end": 26,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Due 30 days after receipt ",
+    "average_font_size": 9.960000038146973,
+    "max_font_size": 9.960000038146973,
+    "min_font_size": 9.960000038146973,
+    "level": null
+  }
+}

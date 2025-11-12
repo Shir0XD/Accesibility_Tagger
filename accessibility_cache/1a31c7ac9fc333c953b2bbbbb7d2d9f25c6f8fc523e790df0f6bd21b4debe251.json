@@ -1,0 +1,41 @@
+{
+  "tag_type": "H2",
+  "content": "INVOICE # BPXINV-00550",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "INVOICE # BPXINV-00550",
+    "title": "INVOICE # BPXINV-00550"
+  },
+  "bbox": [
+    440.2300109863281,
+    99.51497650146484,
+    555.2020263671875,
+    109.54997253417969
+  ],
+  "spans": [
+    {
+      "text": "INVOICE # BPXINV-00550 ",
+      "bbox": [
+        440.2300109863281,
+        99.51497650146484,
+        555.2020263671875,
+        109.54997253417969
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 23,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "heading2",
+    "original_text": "INVOICE # BPXINV-00550 ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": 2
+  }
+}

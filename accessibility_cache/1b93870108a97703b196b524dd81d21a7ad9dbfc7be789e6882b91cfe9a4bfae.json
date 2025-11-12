@@ -1,0 +1,41 @@
+{
+  "tag_type": "H2",
+  "content": "DATE: 23.05.2021",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "DATE: 23.05.2021",
+    "title": "DATE: 23.05.2021"
+  },
+  "bbox": [
+    475.4200134277344,
+    110.91500091552734,
+    555.2020263671875,
+    120.94999694824219
+  ],
+  "spans": [
+    {
+      "text": "DATE: 23.05.2021 ",
+      "bbox": [
+        475.4200134277344,
+        110.91500091552734,
+        555.2020263671875,
+        120.94999694824219
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 17,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "heading2",
+    "original_text": "DATE: 23.05.2021 ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": 2
+  }
+}

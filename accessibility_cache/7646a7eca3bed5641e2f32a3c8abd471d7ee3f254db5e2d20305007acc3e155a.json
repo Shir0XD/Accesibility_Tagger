@@ -1,0 +1,70 @@
+{
+  "tag_type": "P",
+  "content": "15 Octinoxate, Titanium Dioxide, Octisalate BPXPN-00004",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "15 Octinoxate, Titanium Dioxide, Octisalate BPXPN-00004"
+  },
+  "bbox": [
+    94.46399688720703,
+    347.4649963378906,
+    326.4320068359375,
+    364.4300231933594
+  ],
+  "spans": [
+    {
+      "text": "15 ",
+      "bbox": [
+        94.46399688720703,
+        350.94500732421875,
+        107.4020004272461,
+        360.9800109863281
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Octinoxate, Titanium Dioxide, Octisalate ",
+      "bbox": [
+        155.89999389648438,
+        347.4649963378906,
+        326.4320068359375,
+        357.5
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 44,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00004 ",
+      "bbox": [
+        155.89999389648438,
+        357.7400207519531,
+        198.8780059814453,
+        364.4300231933594
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 44,
+      "end": 56,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "15 Octinoxate, Titanium Dioxide, Octisalate BPXPN-00004 ",
+    "average_font_size": 8.0,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

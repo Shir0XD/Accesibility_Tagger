@@ -1,0 +1,100 @@
+{
+  "tag_type": "P",
+  "content": "15 Metformin Hydrochloride (BPXPO-00538) BPXPN-00046",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "15 Metformin Hydrochloride (BPXPO-00538) BPXPN-00046"
+  },
+  "bbox": [
+    94.46399688720703,
+    72.9950180053711,
+    308.9120178222656,
+    89.96001434326172
+  ],
+  "spans": [
+    {
+      "text": "15 ",
+      "bbox": [
+        94.46399688720703,
+        76.4749984741211,
+        107.4020004272461,
+        86.50999450683594
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Metformin Hydrochloride",
+      "bbox": [
+        155.89999389648438,
+        72.9950180053711,
+        258.14898681640625,
+        83.03001403808594
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 26,
+      "matrix": null
+    },
+    {
+      "text": " (BPXPO-00538)",
+      "bbox": [
+        258.6499938964844,
+        75.71001434326172,
+        306.24798583984375,
+        82.40001678466797
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 26,
+      "end": 40,
+      "matrix": null
+    },
+    {
+      "text": " ",
+      "bbox": [
+        306.4100036621094,
+        72.9950180053711,
+        308.9120178222656,
+        83.03001403808594
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 40,
+      "end": 41,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00046 ",
+      "bbox": [
+        155.89999389648438,
+        83.27001190185547,
+        198.8780059814453,
+        89.96001434326172
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 41,
+      "end": 53,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "15 Metformin Hydrochloride (BPXPO-00538) BPXPN-00046 ",
+    "average_font_size": 7.8,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

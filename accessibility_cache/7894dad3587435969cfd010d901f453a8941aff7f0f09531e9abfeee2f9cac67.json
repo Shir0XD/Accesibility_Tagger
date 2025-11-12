@@ -1,0 +1,40 @@
+{
+  "tag_type": "P",
+  "content": "Waxflower",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Waxflower"
+  },
+  "bbox": [
+    127.58000183105469,
+    393.8900146484375,
+    178.7950439453125,
+    404.9300231933594
+  ],
+  "spans": [
+    {
+      "text": "Waxflower ",
+      "bbox": [
+        127.58000183105469,
+        393.8900146484375,
+        178.7950439453125,
+        404.9300231933594
+      ],
+      "font": "Calibri",
+      "size": 11.039999961853027,
+      "color": 0,
+      "start": 0,
+      "end": 10,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Waxflower ",
+    "average_font_size": 11.039999961853027,
+    "max_font_size": 11.039999961853027,
+    "min_font_size": 11.039999961853027,
+    "level": null
+  }
+}

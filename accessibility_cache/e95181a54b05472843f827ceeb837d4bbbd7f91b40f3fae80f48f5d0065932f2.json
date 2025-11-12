@@ -1,0 +1,70 @@
+{
+  "tag_type": "P",
+  "content": "10 Risperidone BPXPN-00023",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "10 Risperidone BPXPN-00023"
+  },
+  "bbox": [
+    94.46399688720703,
+    550.0449829101562,
+    208.71200561523438,
+    567.010009765625
+  ],
+  "spans": [
+    {
+      "text": "10 ",
+      "bbox": [
+        94.46399688720703,
+        553.4049682617188,
+        107.4020004272461,
+        563.4400024414062
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Risperidone ",
+      "bbox": [
+        155.89999389648438,
+        550.0449829101562,
+        208.71200561523438,
+        560.0800170898438
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 15,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00023 ",
+      "bbox": [
+        155.89999389648438,
+        560.3200073242188,
+        198.8780059814453,
+        567.010009765625
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 15,
+      "end": 27,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "10 Risperidone BPXPN-00023 ",
+    "average_font_size": 8.0,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

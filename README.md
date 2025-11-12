@@ -9,15 +9,15 @@ Automated PDF accessibility tagging with LLM-powered structure detection and int
 python auto_tag_pdf.py "path/to/input.pdf" "output_name"
 ```
 
-**Output:** `output/output_name_tagged.pdf`
+**Output:** `output/output_name_<timestamp>.pdf`
 
 ## Features
 
 ✅ **LLM-Powered Classification** - Uses Google Gemini to identify content types  
 ✅ **Complete Taxonomy** - 41 tag types across 9 categories  
-✅ **Intelligent Cache** - Minimizes LLM calls for similar PDFs  
+✅ **Intelligent Cache** - Skips LLM calls when JSON is already cached (PDF hash match)  
 ✅ **Structure Tree** - Creates proper PDF/UA structure hierarchy  
-✅ **MCID Support** - Links structure elements to content  
+✅ **Intelligent Cache** - Skips LLM calls when JSON is already cached (PDF hash match)  
 
 ## Installation
 
@@ -39,15 +39,15 @@ python auto_tag_pdf.py "input.pdf" "my_document"
 ```
 
 Creates:
-- `output/my_document_tagged.pdf` - Tagged PDF
-- `accessibility_cache/my_document_tags.json` - JSON tags
+- `output/my_document_<timestamp>.pdf` – Tagged PDF copy (source PDF left untouched)
+- `accessibility_cache/my_document_tags.json` – Hierarchical structure JSON (reused on next run if the PDF hash matches)
 
 ### Main Scripts
 
-- **`auto_tag_pdf.py`** - Main entry point (USE THIS)
-- **`expert_pdf_tagger.py`** - LLM-powered tag generation
-- **`create_tagged_pdf_complete.py`** - Structure tree creation
-- **`pdf_structure_taxonomy.py`** - Tag type definitions
+- **`auto_tag_pdf.py`** – Orchestrates extraction, caching, and tagging
+- **`expert_pdf_tagger.py`** – Builds the hierarchical JSON (skips LLM if cache/hash matches)
+- **`create_tagged_pdf_itext.py`** – Injects the structure tree into a PDF using itextpy
+- **`pdf_structure_taxonomy.py`** – Defines the PDF/UA taxonomy and helper classes
 
 ## Tag Structure
 
@@ -64,7 +64,6 @@ Document (Root)
 Each tag shows:
 - **Type**: P, Table, H1, etc.
 - **Title**: First 80 chars of content
-- **MCID**: Links to structure
 
 ## Output
 
@@ -80,7 +79,7 @@ Tags display with:
 
 - Python 3.8+
 - Google Gemini API key
-- PyMuPDF, pikepdf, pdfplumber, google-generativeai
+- PyMuPDF, itextpy, pdfplumber, google-generativeai
 
 ## Support
 For issues or questions, see USAGE_GUIDE.md

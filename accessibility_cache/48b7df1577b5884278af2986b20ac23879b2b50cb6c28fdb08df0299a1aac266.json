@@ -1,0 +1,40 @@
+{
+  "tag_type": "P",
+  "content": "Smooth Solomon's",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Smooth Solomon's"
+  },
+  "bbox": [
+    127.58000183105469,
+    480.7900085449219,
+    216.26504516601562,
+    491.83001708984375
+  ],
+  "spans": [
+    {
+      "text": "Smooth Solomon's  ",
+      "bbox": [
+        127.58000183105469,
+        480.7900085449219,
+        216.26504516601562,
+        491.83001708984375
+      ],
+      "font": "Calibri",
+      "size": 11.039999961853027,
+      "color": 0,
+      "start": 0,
+      "end": 18,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Smooth Solomon's  ",
+    "average_font_size": 11.039999961853027,
+    "max_font_size": 11.039999961853027,
+    "min_font_size": 11.039999961853027,
+    "level": null
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "tag_type": "H1",
+  "content": "16.12.2021 Invoice No. 1213",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "16.12.2021 Invoice No. 1213",
+    "title": "16.12.2021 Invoice No. 1213"
+  },
+  "bbox": [
+    36.0,
+    54.76621627807617,
+    339.1748962402344,
+    79.25997924804688
+  ],
+  "spans": [
+    {
+      "text": "16.12.2021 ",
+      "bbox": [
+        36.0,
+        59.189979553222656,
+        131.1439971923828,
+        79.25997924804688
+      ],
+      "font": "ArialMT",
+      "size": 18.0,
+      "color": 0,
+      "start": 0,
+      "end": 11,
+      "matrix": null
+    },
+    {
+      "text": "Invoice No. 1213 ",
+      "bbox": [
+        160.5800018310547,
+        54.76621627807617,
+        339.1748962402344,
+        79.25161743164062
+      ],
+      "font": "Arial-BoldMT",
+      "size": 21.959999084472656,
+      "color": 12528398,
+      "start": 11,
+      "end": 28,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "heading1",
+    "original_text": "16.12.2021 Invoice No. 1213 ",
+    "average_font_size": 19.979999542236328,
+    "max_font_size": 21.959999084472656,
+    "min_font_size": 18.0,
+    "level": 1
+  }
+}

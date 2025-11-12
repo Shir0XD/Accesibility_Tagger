@@ -1,0 +1,55 @@
+{
+  "tag_type": "P",
+  "content": "Ship To Same as recipient",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Ship To Same as recipient"
+  },
+  "bbox": [
+    36.0,
+    200.28619384765625,
+    110.5219955444336,
+    221.74998474121094
+  ],
+  "spans": [
+    {
+      "text": "Ship To ",
+      "bbox": [
+        36.0,
+        200.28619384765625,
+        75.51288604736328,
+        211.39158630371094
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.960000038146973,
+      "color": 4210752,
+      "start": 0,
+      "end": 8,
+      "matrix": null
+    },
+    {
+      "text": "Same as recipient ",
+      "bbox": [
+        36.0,
+        211.71498107910156,
+        110.5219955444336,
+        221.74998474121094
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 12528398,
+      "start": 8,
+      "end": 26,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Ship To Same as recipient ",
+    "average_font_size": 9.480000019073486,
+    "max_font_size": 9.960000038146973,
+    "min_font_size": 9.0,
+    "level": null
+  }
+}

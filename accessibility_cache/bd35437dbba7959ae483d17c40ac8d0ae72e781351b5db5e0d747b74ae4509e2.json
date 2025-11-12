@@ -1,0 +1,40 @@
+{
+  "tag_type": "P",
+  "content": "Deer Sedge",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Deer Sedge"
+  },
+  "bbox": [
+    127.58000183105469,
+    211.81997680664062,
+    181.07504272460938,
+    222.85997009277344
+  ],
+  "spans": [
+    {
+      "text": "Deer Sedge ",
+      "bbox": [
+        127.58000183105469,
+        211.81997680664062,
+        181.07504272460938,
+        222.85997009277344
+      ],
+      "font": "Calibri",
+      "size": 11.039999961853027,
+      "color": 0,
+      "start": 0,
+      "end": 11,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Deer Sedge ",
+    "average_font_size": 11.039999961853027,
+    "max_font_size": 11.039999961853027,
+    "min_font_size": 11.039999961853027,
+    "level": null
+  }
+}

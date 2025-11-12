@@ -1,0 +1,100 @@
+{
+  "tag_type": "P",
+  "content": "10 Avobenzone, octinoxate (BPXPO-00538) BPXPN-00027",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "10 Avobenzone, octinoxate (BPXPO-00538) BPXPN-00027"
+  },
+  "bbox": [
+    94.46399688720703,
+    450.20501708984375,
+    306.75201416015625,
+    467.1700134277344
+  ],
+  "spans": [
+    {
+      "text": "10 ",
+      "bbox": [
+        94.46399688720703,
+        453.68499755859375,
+        107.4020004272461,
+        463.7200012207031
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Avobenzone, octinoxate",
+      "bbox": [
+        155.89999389648438,
+        450.20501708984375,
+        255.98001098632812,
+        460.2400207519531
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 25,
+      "matrix": null
+    },
+    {
+      "text": " (BPXPO-00538)",
+      "bbox": [
+        256.489990234375,
+        452.9200134277344,
+        304.0879821777344,
+        459.6100158691406
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 25,
+      "end": 39,
+      "matrix": null
+    },
+    {
+      "text": " ",
+      "bbox": [
+        304.25,
+        450.20501708984375,
+        306.75201416015625,
+        460.2400207519531
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 39,
+      "end": 40,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00027 ",
+      "bbox": [
+        155.89999389648438,
+        460.4800109863281,
+        198.8780059814453,
+        467.1700134277344
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 40,
+      "end": 52,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "10 Avobenzone, octinoxate (BPXPO-00538) BPXPN-00027 ",
+    "average_font_size": 7.8,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}

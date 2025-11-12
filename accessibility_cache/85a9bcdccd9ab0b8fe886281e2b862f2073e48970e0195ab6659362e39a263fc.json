@@ -1,0 +1,40 @@
+{
+  "tag_type": "P",
+  "content": "Seal",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Seal"
+  },
+  "bbox": [
+    121.81999969482422,
+    500.2300109863281,
+    142.67503356933594,
+    511.27001953125
+  ],
+  "spans": [
+    {
+      "text": "Seal ",
+      "bbox": [
+        121.81999969482422,
+        500.2300109863281,
+        142.67503356933594,
+        511.27001953125
+      ],
+      "font": "Calibri",
+      "size": 11.039999961853027,
+      "color": 0,
+      "start": 0,
+      "end": 5,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Seal ",
+    "average_font_size": 11.039999961853027,
+    "max_font_size": 11.039999961853027,
+    "min_font_size": 11.039999961853027,
+    "level": null
+  }
+}

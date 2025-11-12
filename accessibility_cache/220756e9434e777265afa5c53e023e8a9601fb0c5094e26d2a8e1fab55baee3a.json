@@ -1,0 +1,55 @@
+{
+  "tag_type": "P",
+  "content": "4.45 111.25",
+  "page": 2,
+  "attributes": {
+    "lang": "en",
+    "actualText": "4.45 111.25"
+  },
+  "bbox": [
+    461.260009765625,
+    222.63502502441406,
+    549.56201171875,
+    232.67002868652344
+  ],
+  "spans": [
+    {
+      "text": "4.45 ",
+      "bbox": [
+        461.260009765625,
+        222.63502502441406,
+        482.12200927734375,
+        232.67002868652344
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 5,
+      "matrix": null
+    },
+    {
+      "text": "111.25 ",
+      "bbox": [
+        518.3800048828125,
+        222.63502502441406,
+        549.56201171875,
+        232.67002868652344
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 5,
+      "end": 12,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "4.45 111.25 ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": null
+  }
+}

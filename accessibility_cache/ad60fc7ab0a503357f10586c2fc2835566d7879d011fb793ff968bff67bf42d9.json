@@ -1,0 +1,86 @@
+{
+  "tag_type": "H2",
+  "content": "QUANTITY DESCRIPTION UNIT PRICE TOTAL",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "QUANTITY DESCRIPTION UNIT PRICE TOTAL",
+    "title": "QUANTITY DESCRIPTION UNIT PRICE TOTAL"
+  },
+  "bbox": [
+    75.86399841308594,
+    356.1050109863281,
+    542.1220092773438,
+    366.7400207519531
+  ],
+  "spans": [
+    {
+      "text": "QUANTITY ",
+      "bbox": [
+        75.86399841308594,
+        356.70501708984375,
+        126.00199890136719,
+        366.7400207519531
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 9,
+      "matrix": null
+    },
+    {
+      "text": "DESCRIPTION ",
+      "bbox": [
+        250.72999572753906,
+        356.70501708984375,
+        316.9520263671875,
+        366.7400207519531
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 9,
+      "end": 21,
+      "matrix": null
+    },
+    {
+      "text": "UNIT PRICE ",
+      "bbox": [
+        428.7099914550781,
+        356.1050109863281,
+        484.2820129394531,
+        366.1400146484375
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 21,
+      "end": 32,
+      "matrix": null
+    },
+    {
+      "text": "TOTAL ",
+      "bbox": [
+        508.6600036621094,
+        356.1050109863281,
+        542.1220092773438,
+        366.1400146484375
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 32,
+      "end": 38,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "heading2",
+    "original_text": "QUANTITY DESCRIPTION UNIT PRICE TOTAL ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": 2
+  }
+}

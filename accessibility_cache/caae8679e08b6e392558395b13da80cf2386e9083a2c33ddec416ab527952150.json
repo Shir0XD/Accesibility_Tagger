@@ -1,0 +1,55 @@
+{
+  "tag_type": "P",
+  "content": "COMMENTS OR SPECIAL INSTRUCTIONS: None",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "COMMENTS OR SPECIAL INSTRUCTIONS: None"
+  },
+  "bbox": [
+    59.7599983215332,
+    221.6750030517578,
+    251.91200256347656,
+    242.98997497558594
+  ],
+  "spans": [
+    {
+      "text": "COMMENTS OR SPECIAL INSTRUCTIONS: ",
+      "bbox": [
+        59.7599983215332,
+        221.6750030517578,
+        251.91200256347656,
+        231.7100067138672
+      ],
+      "font": "Arial-BoldMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 34,
+      "matrix": null
+    },
+    {
+      "text": "None ",
+      "bbox": [
+        59.7599983215332,
+        232.95497131347656,
+        84.60599517822266,
+        242.98997497558594
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 34,
+      "end": 39,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "COMMENTS OR SPECIAL INSTRUCTIONS: None ",
+    "average_font_size": 9.0,
+    "max_font_size": 9.0,
+    "min_font_size": 9.0,
+    "level": null
+  }
+}

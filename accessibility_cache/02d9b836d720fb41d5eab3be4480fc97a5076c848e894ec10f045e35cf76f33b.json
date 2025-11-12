@@ -1,0 +1,41 @@
+{
+  "tag_type": "H1",
+  "content": "INVOICE",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "INVOICE",
+    "title": "INVOICE"
+  },
+  "bbox": [
+    469.05999755859375,
+    54.583770751953125,
+    558.2711181640625,
+    76.9283676147461
+  ],
+  "spans": [
+    {
+      "text": "INVOICE ",
+      "bbox": [
+        469.05999755859375,
+        54.583770751953125,
+        558.2711181640625,
+        76.9283676147461
+      ],
+      "font": "Arial-BoldMT",
+      "size": 20.040000915527344,
+      "color": 5855577,
+      "start": 0,
+      "end": 8,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "heading1",
+    "original_text": "INVOICE ",
+    "average_font_size": 20.040000915527344,
+    "max_font_size": 20.040000915527344,
+    "min_font_size": 20.040000915527344,
+    "level": 1
+  }
+}

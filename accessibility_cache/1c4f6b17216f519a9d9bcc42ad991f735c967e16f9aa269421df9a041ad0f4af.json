@@ -1,0 +1,40 @@
+{
+  "tag_type": "P",
+  "content": "Glossostigma",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "Glossostigma"
+  },
+  "bbox": [
+    127.58000183105469,
+    307.1300048828125,
+    189.47503662109375,
+    318.1700134277344
+  ],
+  "spans": [
+    {
+      "text": "Glossostigma ",
+      "bbox": [
+        127.58000183105469,
+        307.1300048828125,
+        189.47503662109375,
+        318.1700134277344
+      ],
+      "font": "Calibri",
+      "size": 11.039999961853027,
+      "color": 0,
+      "start": 0,
+      "end": 13,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "Glossostigma ",
+    "average_font_size": 11.039999961853027,
+    "max_font_size": 11.039999961853027,
+    "min_font_size": 11.039999961853027,
+    "level": null
+  }
+}

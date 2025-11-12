@@ -1,0 +1,100 @@
+{
+  "tag_type": "P",
+  "content": "10 Ziprasidone hydrochloride (BPXPO-00537) BPXPN-00044",
+  "page": 1,
+  "attributes": {
+    "lang": "en",
+    "actualText": "10 Ziprasidone hydrochloride (BPXPO-00537) BPXPN-00044"
+  },
+  "bbox": [
+    94.46399688720703,
+    525.0849609375,
+    314.9120178222656,
+    542.0499877929688
+  ],
+  "spans": [
+    {
+      "text": "10 ",
+      "bbox": [
+        94.46399688720703,
+        528.4449462890625,
+        107.4020004272461,
+        538.47998046875
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 0,
+      "end": 3,
+      "matrix": null
+    },
+    {
+      "text": "Ziprasidone hydrochloride",
+      "bbox": [
+        155.89999389648438,
+        525.0849609375,
+        264.12493896484375,
+        535.1199951171875
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 3,
+      "end": 28,
+      "matrix": null
+    },
+    {
+      "text": " (BPXPO-00537)",
+      "bbox": [
+        264.5299987792969,
+        527.7999877929688,
+        312.24798583984375,
+        534.489990234375
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 28,
+      "end": 42,
+      "matrix": null
+    },
+    {
+      "text": " ",
+      "bbox": [
+        312.4100036621094,
+        525.0849609375,
+        314.9120178222656,
+        535.1199951171875
+      ],
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 0,
+      "start": 42,
+      "end": 43,
+      "matrix": null
+    },
+    {
+      "text": "BPXPN-00044 ",
+      "bbox": [
+        155.89999389648438,
+        535.3599853515625,
+        198.8780059814453,
+        542.0499877929688
+      ],
+      "font": "ArialMT",
+      "size": 6.0,
+      "color": 0,
+      "start": 43,
+      "end": 55,
+      "matrix": null
+    }
+  ],
+  "metadata": {
+    "node_type": "paragraph",
+    "original_text": "10 Ziprasidone hydrochloride (BPXPO-00537) BPXPN-00044 ",
+    "average_font_size": 7.8,
+    "max_font_size": 9.0,
+    "min_font_size": 6.0,
+    "level": null
+  }
+}
